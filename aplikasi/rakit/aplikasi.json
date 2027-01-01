@@ -1,0 +1,11 @@
+{
+  "paket": "com.mashirolabs.rakit",
+  "android_min": "7.0",
+  "arsitektur": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "rilis": null,
+  "uptodown": null
+}

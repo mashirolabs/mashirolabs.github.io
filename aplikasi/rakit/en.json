@@ -1,0 +1,398 @@
+{
+  "nama": "Rakit",
+  "slug": {
+    "panduan": "how-to-install-xapk",
+    "privasi": "privacy-policy"
+  },
+  "laman": {
+    "judul_tab": "Rakit: XAPK, APKM, and split APK installer for Android",
+    "deskripsi": "Free XAPK and split APK installer for Android {android} and up. Install XAPK, APKM, and APKS, see why installs fail, and export apps. No ads.",
+    "judul": "Rakit: XAPK & Split Installer",
+    "pembuka": "Install XAPK, APKM, and APKS files on Android, and export the apps you already have.",
+    "lencana": [
+      "Free",
+      "No ads",
+      "Android {android} and up"
+    ],
+    "layar_judul": "Take a look inside",
+    "layar_catatan": "App and file names in these images are examples only.",
+    "layar": [
+      [
+        "beranda",
+        "Finds the app files on your phone automatically",
+        "Rakit's Home screen showing the phone's architecture, free space, and a list of the app files found"
+      ],
+      [
+        "rincian",
+        "See what's in a file before you install it",
+        "Details of an XAPK file in Rakit, with its identity and compatibility with the phone"
+      ],
+      [
+        "gagal",
+        "Failed installs are explained, along with the fix",
+        "A Rakit popup explaining that the app needs a newer Android version"
+      ],
+      [
+        "ekspor",
+        "Export the apps you've installed",
+        "The Export tab in Rakit with a list of installed apps"
+      ],
+      [
+        "perangkat",
+        "Your phone's info on one page",
+        "The Device page in Rakit with a summary, processor, and memory"
+      ]
+    ],
+    "tentang_judul": "Why won't the file install?",
+    "tentang": [
+      "Many apps now come in several splits: a base APK, plus parts for specific processors, screens, and languages. The splits are packed into an XAPK, APKM, or APKS file, and Android can't open those directly.",
+      "Rakit reads the file, picks the splits that fit your phone, and hands them to Android to install. Android still asks for your approval every time."
+    ],
+    "fitur_judul": "What Rakit can do",
+    "fitur": [
+      [
+        "scan-search",
+        "Finds files automatically",
+        "Rakit looks for app files in your storage and SD card. It recognizes them by their contents, so renamed files are still read correctly."
+      ],
+      [
+        "list-checks",
+        "Checks before installing",
+        "Android version, processor, free space, signature, and whether the file is complete are all checked first."
+      ],
+      [
+        "package-plus",
+        "Installs the right splits",
+        "Splits are chosen automatically. If you know what you're doing, you can change the selection yourself."
+      ],
+      [
+        "package-open",
+        "Opens archives",
+        "Open ZIP, RAR, and 7Z files that contain apps, including password-protected ones."
+      ],
+      [
+        "folder-output",
+        "Exports apps",
+        "Save an installed app as an APK or APKS file, as a backup or to move it to another phone."
+      ],
+      [
+        "shield-check",
+        "Flags suspicious signs",
+        "Rakit points out sensitive permissions and unusual signatures. This check does not replace an antivirus."
+      ]
+    ],
+    "gagal_judul": "Install failed? Find out why",
+    "gagal_isi": "Android often just says \"App not installed\". Rakit names the cause and what you can do about it.",
+    "gagal_kepala": [
+      "Cause",
+      "What to do next"
+    ],
+    "gagal": [
+      [
+        "Wrong processor type",
+        "Find the variant for your phone's processor. You can copy the architecture name."
+      ],
+      [
+        "Your Android is too old",
+        "Update Android if you can, or look for an older version of the app."
+      ],
+      [
+        "This app is too old",
+        "Look for a newer version of the app."
+      ],
+      [
+        "Conflicts with the installed app",
+        "Export the installed app as a backup first, then uninstall it and install again. Its data will be lost."
+      ],
+      [
+        "The file is incomplete",
+        "Download the full package again."
+      ],
+      [
+        "Not enough space",
+        "Remove files or apps you don't use, then try again."
+      ],
+      [
+        "The file is damaged",
+        "Download the file again, preferably from another source."
+      ]
+    ],
+    "format_judul": "Supported formats",
+    "format_kepala": [
+      "Format",
+      "What it is",
+      "In Rakit"
+    ],
+    "format_ya": "Can be installed",
+    "format_tidak": "Recognized only",
+    "format": [
+      [
+        "APK",
+        "One complete app",
+        true
+      ],
+      [
+        "APKS",
+        "An app split into parts",
+        true
+      ],
+      [
+        "XAPK",
+        "Like APKS, sometimes with game data (OBB)",
+        true
+      ],
+      [
+        "APKM",
+        "A package from APKMirror. Older locked ones can't be opened",
+        true
+      ],
+      [
+        "ZIP, RAR, 7Z",
+        "An archive containing one of the formats above",
+        true
+      ],
+      [
+        "AAB",
+        "A developer upload, must be converted on a computer first",
+        false
+      ],
+      [
+        "DEX, JAR, AAR",
+        "Pieces of code, not apps",
+        false
+      ]
+    ],
+    "pasang_judul": "How to install Rakit",
+    "pasang": [
+      [
+        "Download the APK",
+        "Get it from this page or from Uptodown. It's the same file."
+      ],
+      [
+        "Allow the install",
+        "Android asks for permission to install apps from your browser or file manager."
+      ],
+      [
+        "Open Rakit",
+        "Follow the short tutorial, or skip it."
+      ],
+      [
+        "Pick a file",
+        "Tap Install on a compatible file, then approve when Android asks."
+      ]
+    ],
+    "pasang_tautan": "Full guide to installing XAPK files",
+    "izin_judul": "The permissions it asks for, and why",
+    "izin_isi": "Rakit has no internet permission, so the app can't send anything on its own.",
+    "izin": [
+      [
+        "Install apps",
+        "Installs the files you choose."
+      ],
+      [
+        "All files access",
+        "Finds app files automatically on Android 11 and up. You can say no and still pick files yourself."
+      ],
+      [
+        "Read and write storage",
+        "The same purpose, on Android 10 and below."
+      ],
+      [
+        "Request to uninstall apps",
+        "Lets Rakit offer to uninstall when the installed version conflicts. Android always asks you to confirm."
+      ],
+      [
+        "Notifications",
+        "Shows progress when installing large files."
+      ]
+    ],
+    "rincian_judul": "App details",
+    "rincian": {
+      "versi": "Version",
+      "tanggal": "Release date",
+      "ukuran": "Download size",
+      "android": "Minimum Android",
+      "android_nilai": "{android}",
+      "arsitektur": "Architecture",
+      "bahasa": "App languages",
+      "bahasa_nilai": "Indonesian, English",
+      "harga": "Price",
+      "harga_nilai": "Free, no ads or purchases",
+      "pembuat": "Developer",
+      "paket": "Package name",
+      "sha": "SHA-256 of the APK file"
+    },
+    "catatan_judul": "What's new in version {versi}",
+    "tanya_judul": "Frequently asked questions",
+    "tanya": [
+      [
+        "What is an XAPK file?",
+        "An XAPK is an archive that holds an Android app along with its extra parts, such as splits for specific processors or game data. Because it isn't a single APK, Android can't install it directly."
+      ],
+      [
+        "Does Rakit need root?",
+        "No. Rakit uses Android's official install method, and you're always asked to approve."
+      ],
+      [
+        "Can I install games with OBB data?",
+        "Yes, on many phones. If your phone locks the OBB folder, Rakit saves the data in another folder and explains how to move it."
+      ],
+      [
+        "Are app data and logins exported too?",
+        "No. An export contains only the app. Android doesn't let regular apps copy other apps' data."
+      ],
+      [
+        "Can Rakit guarantee that a file has no problems?",
+        "No. Rakit only flags things that look suspicious. Still download apps only from sources you trust."
+      ],
+      [
+        "Does Rakit offer apps to download?",
+        "No. Rakit only installs files that are already on your phone."
+      ],
+      [
+        "Why isn't it on Google Play yet?",
+        "Rakit is released on this site and Uptodown first, until it's stable. Google Play will follow."
+      ]
+    ],
+    "ringkas": "Install XAPK, APKM, and APKS files, and export apps you've already installed.",
+    "kategori": "Tools",
+    "fakta": {
+      "kategori": "Category",
+      "status": "Status",
+      "status_uji": "Still in testing"
+    },
+    "bagian_label": "On this page",
+    "bagian": {
+      "layar": "Screenshots",
+      "fitur": "Features",
+      "gagal": "Install fixes",
+      "format": "Formats",
+      "pasang": "How to install",
+      "izin": "Permissions",
+      "rincian": "Details",
+      "tanya": "FAQ"
+    }
+  },
+  "panduan": {
+    "judul_tab": "How to install XAPK on Android and fix failed installs",
+    "deskripsi": "Install an XAPK file on your Android phone without root. Learn what's inside an XAPK and how to fix a failed install, including \"App not installed\".",
+    "judul": "How to install XAPK files on Android",
+    "pembuka": "You can't install an XAPK just by tapping it, because it holds several files at once. You need an installer such as Rakit, and you don't need root.",
+    "langkah_judul": "Installation steps",
+    "langkah": [
+      [
+        "Install Rakit",
+        "Open the Rakit page, download the APK, then allow the install when Android asks."
+      ],
+      [
+        "Download the XAPK from a source you trust",
+        "Wait until the download has fully finished. An interrupted download is a common cause of failure."
+      ],
+      [
+        "Open the file in Rakit",
+        "Rakit shows it on Home. You can also choose Open with, then Rakit, from your file manager or messaging app."
+      ],
+      [
+        "Check its status",
+        "Compatible means the Android version and processor match. If the file isn't compatible, the button changes to Why?"
+      ],
+      [
+        "Tap Install",
+        "Approve when Android asks, then open the app."
+      ]
+    ],
+    "isi_judul": "What's inside an XAPK file?",
+    "isi": [
+      [
+        "Base APK",
+        "The core of the app. Always installed."
+      ],
+      [
+        "Processor splits",
+        "Code for arm64-v8a, armeabi-v7a, or x86_64. Your phone only needs one."
+      ],
+      [
+        "Screen and language splits",
+        "Images for a specific screen density and text for each language."
+      ],
+      [
+        "OBB data",
+        "Large game data, such as maps and sound. Not every XAPK has it."
+      ]
+    ],
+    "masalah_judul": "If the install fails",
+    "masalah": [
+      [
+        "You see \"App not installed\"",
+        "Usually the splits are incomplete, the processor doesn't match, or the same app signed by a different developer is already installed. Open the file in Rakit to see the cause."
+      ],
+      [
+        "Renaming it to .apk doesn't work",
+        "Renaming doesn't change what's inside. An XAPK is still an archive, so Android still rejects it."
+      ],
+      [
+        "A game asks for an extra download",
+        "The OBB data may not have been copied. Rakit copies it if your phone allows, or tells you which folder to move."
+      ],
+      [
+        "Android warns about unknown sources",
+        "That's normal for apps from outside the Play Store. Continue only if you trust where the file came from."
+      ]
+    ],
+    "komputer_judul": "Using a computer, without an installer app",
+    "komputer": "Change the file extension to .zip and extract it. Connect your phone with USB debugging turned on, then install the base APK together with the matching splits using this one command:",
+    "tombol": "See Rakit"
+  },
+  "privasi": {
+    "judul_tab": "Rakit privacy policy",
+    "deskripsi": "Rakit doesn't collect or send your data. Read about its permissions, what's stored on your phone, and the donation page.",
+    "judul": "Rakit privacy policy",
+    "berlaku": "Effective {tanggal}",
+    "pembuka": "Rakit doesn't collect your data, store it on a server, or send it anywhere.",
+    "bagian": [
+      [
+        "Data the app reads",
+        [
+          "Rakit reads the app files in your storage, the list of installed apps that have an icon in your app menu, and phone information such as the Android version and processor. All of it is used to show, check, install, and export apps.",
+          "Those lists are kept only on your phone and aren't included in cloud backups. Rakit has no internet permission."
+        ]
+      ],
+      [
+        "Ads and tracking",
+        [
+          "There are no ads, analytics, or third-party crash reporting."
+        ]
+      ],
+      [
+        "Permissions",
+        [
+          "File access is used to find and read app files, and to save exports. The install permission is used only when you tap Install. Android always confirms a request to uninstall an app. Notifications are used to show progress. You can revoke any permission in Android settings."
+        ]
+      ],
+      [
+        "Sharing at your request",
+        [
+          "When you tap Share, the file or text is handed to the app you choose. From then on, that app's policy applies."
+        ]
+      ],
+      [
+        "Donations",
+        [
+          "The support button opens a SociaBuzz page in your browser. SociaBuzz handles the payment under its own privacy policy."
+        ]
+      ],
+      [
+        "Deleting data",
+        [
+          "Uninstall Rakit or clear its data in Android settings. Files you've exported are kept."
+        ]
+      ],
+      [
+        "Changes",
+        [
+          "If this policy changes, the new version will be posted on this page with a new date."
+        ]
+      ]
+    ]
+  }
+}

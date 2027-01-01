@@ -1,0 +1,111 @@
+{
+  "kode": "en",
+  "nama": "English",
+  "og": "en_US",
+  "arah": "ltr",
+  "awalan": "",
+  "umum": {
+    "lewati": "Skip to content",
+    "menu_aplikasi": "Apps",
+    "menu_panduan": "Guides",
+    "bahasa": "Language",
+    "tawaran": "This site is also available in English",
+    "unduh": "Download APK",
+    "uptodown": "Download from Uptodown",
+    "segera": "Coming soon",
+    "segera_isi": "Rakit is still being tested. The download button will appear here once the first version is out.",
+    "dukung": "Support us on SociaBuzz",
+    "kaki": "Free Android apps with no ads.",
+    "privasi": "Privacy policy",
+    "kontak": "Contact",
+    "salah": "Page not found",
+    "salah_isi": "The address may have a typo, or the page has moved.",
+    "ke_beranda": "Go to the homepage",
+    "menu_beranda": "Home",
+    "jejak": "Breadcrumb",
+    "semua_aplikasi": "All apps",
+    "kaki_aplikasi": "Apps",
+    "kaki_bantuan": "Help",
+    "kaki_tentang": "MasHIRO Labs",
+    "kirim_email": "Send email",
+    "privasi_situs": "Site privacy",
+    "merek_dagang": "Android is a trademark of Google LLC.",
+    "hak": "All rights reserved.",
+    "android_ke_atas": "Android {android} and up",
+    "lihat_aplikasi": "See {nama}"
+  },
+  "beranda": {
+    "judul_tab": "MasHIRO Labs: free Android apps with no ads",
+    "deskripsi": "MasHIRO Labs makes free Android apps with no ads or in-app purchases. Start with Rakit, an installer for XAPK, APKM, and APKS files.",
+    "judul": "Free Android apps with no ads",
+    "pembuka": "MasHIRO Labs makes small tools that solve one problem all the way. Every feature is open to everyone.",
+    "lihat": "Meet Rakit",
+    "gambar": "A shelf of white tiles holding MasHIRO Labs app icons",
+    "app_judul": "Rakit installs app files that aren't regular APKs",
+    "app_isi": "Open an XAPK, APKM, or APKS file and install the parts that fit your phone. If it fails, Rakit tells you why and what to do next.",
+    "app_tombol": "See Rakit",
+    "janji_judul": "What's true of every app we make",
+    "janji": [
+      [
+        "ban",
+        "No ads",
+        "No ads, subscriptions, or in-app purchases."
+      ],
+      [
+        "eye-off",
+        "No trackers",
+        "No analytics. Our apps don't collect your data."
+      ],
+      [
+        "lock-open",
+        "No locked features",
+        "Donating doesn't unlock anything, because everything is already unlocked."
+      ]
+    ],
+    "dukung_judul": "Found it useful? You can support us",
+    "dukung_isi": "Donations help keep these apps in development. Every feature stays open to everyone, whether you donate or not.",
+    "lihat_semua": "See all apps",
+    "lain_judul": "More apps",
+    "panduan_judul": "Quick guides",
+    "panduan_isi": "Step-by-step answers to common problems."
+  },
+  "slug": {
+    "katalog": "apps",
+    "privasi_situs": "privacy"
+  },
+  "katalog": {
+    "judul_tab": "Free Android apps with no ads | MasHIRO Labs",
+    "deskripsi": "Browse Android apps by MasHIRO Labs. All are free, with no ads and no in-app purchases.",
+    "judul": "All apps",
+    "pembuka": "Each app has its own page with details, permissions, and how to install it.",
+    "catatan": "New apps will appear on this page."
+  },
+  "privasi_situs": {
+    "judul_tab": "MasHIRO Labs website privacy policy",
+    "deskripsi": "The MasHIRO Labs website uses no cookies or analytics. Read about hosting, donations, email, and each app's privacy policy.",
+    "judul": "Privacy on this site",
+    "pembuka": "This site uses no cookies, analytics, or ads.",
+    "bagian": [
+      [
+        "What gets logged when you visit",
+        [
+          "This site is hosted on GitHub Pages, and GitHub logs visitors' IP addresses for security. Fonts and scripts load from this site itself, not from third parties."
+        ]
+      ],
+      [
+        "Donations",
+        [
+          "The support button opens a SociaBuzz page. SociaBuzz handles the payment under its own privacy policy."
+        ]
+      ],
+      [
+        "Email",
+        [
+          "If you send an email, your address and message are only used to reply to you."
+        ]
+      ]
+    ],
+    "aplikasi": "Each app's policy",
+    "kontak_isi": "You can send privacy questions to this address:"
+  }
+}

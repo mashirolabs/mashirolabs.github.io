@@ -1,0 +1,398 @@
+{
+  "nama": "Rakit",
+  "slug": {
+    "panduan": "cara-memasang-xapk",
+    "privasi": "kebijakan-privasi"
+  },
+  "laman": {
+    "judul_tab": "Rakit: pasang XAPK, APKM, dan APKS di Android",
+    "deskripsi": "Rakit memasang XAPK, APKM, APKS, dan APK di Android {android} ke atas, menjelaskan kenapa pemasangan gagal, dan mengekspor aplikasi terpasang. Gratis, tanpa iklan.",
+    "judul": "Rakit: XAPK & Split Installer",
+    "pembuka": "Pasang XAPK, APKM, dan APKS di Android, lalu ekspor aplikasi yang sudah terpasang.",
+    "lencana": [
+      "Gratis",
+      "Tanpa iklan",
+      "Android {android} ke atas"
+    ],
+    "layar_judul": "Lihat isinya",
+    "layar_catatan": "Nama aplikasi dan berkas di gambar hanya contoh.",
+    "layar": [
+      [
+        "beranda",
+        "Berkas aplikasi di HP ditemukan otomatis",
+        "Beranda Rakit menampilkan arsitektur HP, ruang kosong, dan daftar berkas aplikasi yang ditemukan"
+      ],
+      [
+        "rincian",
+        "Isi berkas terlihat sebelum dipasang",
+        "Rincian satu berkas XAPK di Rakit, berisi identitas dan kecocokannya dengan HP"
+      ],
+      [
+        "gagal",
+        "Alasan gagal dijelaskan, lengkap dengan solusinya",
+        "Popup Rakit yang menjelaskan bahwa aplikasi butuh versi Android lebih baru"
+      ],
+      [
+        "ekspor",
+        "Aplikasi terpasang bisa diekspor",
+        "Tab Ekspor di Rakit dengan daftar aplikasi yang terpasang"
+      ],
+      [
+        "perangkat",
+        "Info HP dalam satu laman",
+        "Laman Perangkat di Rakit dengan ringkasan, prosesor, dan memori"
+      ]
+    ],
+    "tentang_judul": "Kenapa berkasnya tidak mau terpasang?",
+    "tentang": [
+      "Banyak aplikasi sekarang dibagikan dalam beberapa pecahan: satu bagian utama, ditambah bagian untuk prosesor, layar, dan bahasa tertentu. Pecahan itu dibungkus menjadi XAPK, APKM, atau APKS, dan Android tidak bisa membukanya langsung.",
+      "Rakit membaca isi berkasnya, memilih pecahan yang cocok untuk HP kamu, lalu menyerahkannya ke Android untuk dipasang. Android tetap meminta persetujuanmu setiap kali."
+    ],
+    "fitur_judul": "Yang bisa dilakukan Rakit",
+    "fitur": [
+      [
+        "scan-search",
+        "Menemukan berkas otomatis",
+        "Rakit mencari berkas aplikasi di penyimpanan dan kartu SD. Jenisnya dikenali dari isinya, jadi berkas yang berganti nama tetap terbaca."
+      ],
+      [
+        "list-checks",
+        "Memeriksa sebelum memasang",
+        "Versi Android, prosesor, ruang kosong, tanda tangan, dan kelengkapan berkas diperiksa lebih dulu."
+      ],
+      [
+        "package-plus",
+        "Memasang pecahan yang tepat",
+        "Pecahan dipilih otomatis. Kalau kamu paham caranya, pilihannya bisa diubah sendiri."
+      ],
+      [
+        "package-open",
+        "Membuka arsip",
+        "ZIP, RAR, dan 7Z yang berisi aplikasi bisa langsung dibuka, termasuk yang memakai kata sandi."
+      ],
+      [
+        "folder-output",
+        "Mengekspor aplikasi",
+        "Simpan aplikasi terpasang sebagai APK atau APKS untuk cadangan atau dipindah ke HP lain."
+      ],
+      [
+        "shield-check",
+        "Menandai hal yang mencurigakan",
+        "Rakit menunjukkan izin sensitif dan tanda tangan yang janggal. Pemeriksaan ini tidak menggantikan antivirus."
+      ]
+    ],
+    "gagal_judul": "Gagal memasang? Kamu tahu sebabnya",
+    "gagal_isi": "Android sering hanya menulis \"Aplikasi tidak terinstal\". Rakit menyebut penyebabnya dan apa yang bisa kamu lakukan.",
+    "gagal_kepala": [
+      "Penyebab",
+      "Langkah berikutnya"
+    ],
+    "gagal": [
+      [
+        "Prosesornya tidak cocok",
+        "Cari varian untuk prosesor HP kamu. Nama arsitekturnya bisa disalin."
+      ],
+      [
+        "Android kamu belum cukup baru",
+        "Perbarui Android bila tersedia, atau cari versi aplikasi yang lebih lama."
+      ],
+      [
+        "Aplikasinya terlalu tua",
+        "Cari versi aplikasi yang lebih baru."
+      ],
+      [
+        "Bentrok dengan yang terpasang",
+        "Ekspor dulu yang terpasang sebagai cadangan, lalu hapus dan pasang lagi. Data di dalamnya ikut hilang."
+      ],
+      [
+        "Berkasnya tidak lengkap",
+        "Unduh ulang paket lengkapnya."
+      ],
+      [
+        "Ruang tidak cukup",
+        "Hapus berkas atau aplikasi yang tidak dipakai, lalu coba lagi."
+      ],
+      [
+        "Berkasnya rusak",
+        "Unduh ulang, sebaiknya dari sumber lain."
+      ]
+    ],
+    "format_judul": "Format yang didukung",
+    "format_kepala": [
+      "Format",
+      "Isinya",
+      "Di Rakit"
+    ],
+    "format_ya": "Bisa dipasang",
+    "format_tidak": "Hanya dikenali",
+    "format": [
+      [
+        "APK",
+        "Satu aplikasi utuh",
+        true
+      ],
+      [
+        "APKS",
+        "Aplikasi yang dipecah menjadi beberapa bagian",
+        true
+      ],
+      [
+        "XAPK",
+        "Seperti APKS, kadang dengan data game (OBB)",
+        true
+      ],
+      [
+        "APKM",
+        "Paket dari APKMirror. Versi lama yang terkunci tidak bisa dibuka",
+        true
+      ],
+      [
+        "ZIP, RAR, 7Z",
+        "Arsip yang berisi salah satu format di atas",
+        true
+      ],
+      [
+        "AAB",
+        "Bahan unggahan developer, harus diubah dulu di komputer",
+        false
+      ],
+      [
+        "DEX, JAR, AAR",
+        "Potongan kode, bukan aplikasi",
+        false
+      ]
+    ],
+    "pasang_judul": "Cara memasang Rakit",
+    "pasang": [
+      [
+        "Unduh APK-nya",
+        "Dari laman ini atau dari Uptodown. Berkasnya sama."
+      ],
+      [
+        "Izinkan pemasangan",
+        "Android meminta izin untuk memasang aplikasi dari browser atau pengelola berkas kamu."
+      ],
+      [
+        "Buka Rakit",
+        "Ikuti tutorial singkatnya, atau langsung lewati."
+      ],
+      [
+        "Pilih berkas",
+        "Ketuk Pasang pada berkas yang cocok, lalu setujui saat Android bertanya."
+      ]
+    ],
+    "pasang_tautan": "Panduan lengkap memasang XAPK",
+    "izin_judul": "Izin yang diminta dan alasannya",
+    "izin_isi": "Rakit tidak punya izin internet, jadi aplikasinya tidak bisa mengirim apa pun sendiri.",
+    "izin": [
+      [
+        "Memasang aplikasi",
+        "Memasang berkas yang kamu pilih."
+      ],
+      [
+        "Akses semua berkas",
+        "Menemukan berkas aplikasi secara otomatis di Android 11 ke atas. Boleh ditolak, kamu tetap bisa memilih berkas sendiri."
+      ],
+      [
+        "Baca dan tulis penyimpanan",
+        "Kegunaan yang sama, di Android 10 ke bawah."
+      ],
+      [
+        "Meminta hapus aplikasi",
+        "Menawarkan penghapusan saat versi terpasang bentrok. Android selalu meminta konfirmasimu."
+      ],
+      [
+        "Notifikasi",
+        "Menampilkan kemajuan saat memasang berkas besar."
+      ]
+    ],
+    "rincian_judul": "Rincian aplikasi",
+    "rincian": {
+      "versi": "Versi",
+      "tanggal": "Tanggal terbit",
+      "ukuran": "Ukuran unduhan",
+      "android": "Android minimum",
+      "android_nilai": "{android}",
+      "arsitektur": "Arsitektur",
+      "bahasa": "Bahasa aplikasi",
+      "bahasa_nilai": "Indonesia, Inggris",
+      "harga": "Harga",
+      "harga_nilai": "Gratis, tanpa iklan dan pembelian",
+      "pembuat": "Pembuat",
+      "paket": "Nama paket",
+      "sha": "SHA-256 berkas APK"
+    },
+    "catatan_judul": "Yang baru di versi {versi}",
+    "tanya_judul": "Pertanyaan yang sering muncul",
+    "tanya": [
+      [
+        "Apa itu berkas XAPK?",
+        "XAPK adalah arsip yang berisi aplikasi Android beserta bagian tambahannya, misalnya pecahan untuk prosesor tertentu atau data game. Karena bukan APK tunggal, Android tidak bisa memasangnya langsung."
+      ],
+      [
+        "Apakah Rakit butuh root?",
+        "Tidak. Rakit memakai cara pemasangan resmi Android, dan persetujuanmu selalu diminta."
+      ],
+      [
+        "Apakah game dengan data OBB bisa dipasang?",
+        "Bisa di banyak HP. Kalau HP kamu menutup folder OBB, Rakit menyimpan datanya di folder lain dan menjelaskan cara memindahkannya."
+      ],
+      [
+        "Apakah data dan login ikut diekspor?",
+        "Tidak. Hasil ekspor hanya berisi aplikasinya. Android tidak mengizinkan aplikasi biasa menyalin data aplikasi lain."
+      ],
+      [
+        "Apakah Rakit memastikan sebuah berkas bebas masalah?",
+        "Tidak. Rakit hanya menandai hal yang patut dicurigai. Tetap unduh aplikasi dari sumber yang kamu percaya."
+      ],
+      [
+        "Apakah Rakit menyediakan aplikasi untuk diunduh?",
+        "Tidak. Rakit hanya memasang berkas yang sudah ada di HP kamu."
+      ],
+      [
+        "Kenapa belum ada di Google Play?",
+        "Rakit terbit lebih dulu di situs ini dan Uptodown sampai versinya stabil. Google Play menyusul."
+      ]
+    ],
+    "ringkas": "Pasang XAPK, APKM, dan APKS, lalu ekspor aplikasi yang sudah terpasang.",
+    "kategori": "Alat",
+    "fakta": {
+      "kategori": "Kategori",
+      "status": "Status",
+      "status_uji": "Masih diuji"
+    },
+    "bagian_label": "Bagian laman ini",
+    "bagian": {
+      "layar": "Gambar",
+      "fitur": "Fitur",
+      "gagal": "Solusi gagal",
+      "format": "Format",
+      "pasang": "Cara pasang",
+      "izin": "Izin",
+      "rincian": "Rincian",
+      "tanya": "Tanya jawab"
+    }
+  },
+  "panduan": {
+    "judul_tab": "Cara memasang XAPK di Android, lengkap dengan solusi saat gagal",
+    "deskripsi": "Langkah memasang berkas XAPK di HP Android tanpa root, apa isinya, dan cara mengatasi pemasangan yang gagal.",
+    "judul": "Cara memasang XAPK di Android",
+    "pembuka": "XAPK tidak bisa dipasang dengan mengetuknya begitu saja, karena isinya beberapa berkas sekaligus. Kamu butuh pemasang seperti Rakit, dan tidak perlu root.",
+    "langkah_judul": "Langkah memasang",
+    "langkah": [
+      [
+        "Pasang Rakit",
+        "Buka laman Rakit, unduh APK-nya, lalu izinkan pemasangan saat Android memintanya."
+      ],
+      [
+        "Unduh XAPK dari sumber yang kamu percaya",
+        "Tunggu sampai unduhannya benar-benar selesai. Berkas yang terputus adalah penyebab gagal yang umum."
+      ],
+      [
+        "Buka berkasnya di Rakit",
+        "Rakit menampilkannya di Beranda. Kamu juga bisa memilih Buka dengan, lalu Rakit, dari pengelola berkas atau aplikasi pesan."
+      ],
+      [
+        "Periksa statusnya",
+        "Tanda Cocok berarti versi Android dan prosesornya sesuai. Kalau tidak cocok, tombolnya berubah menjadi Alasan."
+      ],
+      [
+        "Ketuk Pasang",
+        "Setujui saat Android bertanya, lalu buka aplikasinya."
+      ]
+    ],
+    "isi_judul": "Apa isi berkas XAPK?",
+    "isi": [
+      [
+        "APK utama",
+        "Bagian inti aplikasi. Selalu dipasang."
+      ],
+      [
+        "Pecahan prosesor",
+        "Kode untuk arm64-v8a, armeabi-v7a, atau x86_64. Cukup satu yang dipakai HP kamu."
+      ],
+      [
+        "Pecahan layar dan bahasa",
+        "Gambar untuk kepadatan layar tertentu dan teks per bahasa."
+      ],
+      [
+        "Data OBB",
+        "Data besar milik game, misalnya peta dan suara. Tidak semua XAPK memilikinya."
+      ]
+    ],
+    "masalah_judul": "Kalau pemasangannya gagal",
+    "masalah": [
+      [
+        "Muncul \"Aplikasi tidak terinstal\"",
+        "Biasanya karena pecahannya tidak lengkap, prosesornya berbeda, atau aplikasi yang sama dari pembuat lain sudah terpasang. Buka lewat Rakit untuk melihat penyebabnya."
+      ],
+      [
+        "Mengganti nama menjadi .apk tidak berhasil",
+        "Mengganti nama tidak mengubah isinya. XAPK tetap berupa arsip, jadi Android tetap menolaknya."
+      ],
+      [
+        "Game meminta unduhan tambahan",
+        "Data OBB mungkin belum tersalin. Rakit menyalinnya bila HP mengizinkan, atau memberi tahu folder yang harus kamu pindahkan."
+      ],
+      [
+        "Android memperingatkan soal sumber tidak dikenal",
+        "Itu wajar untuk aplikasi dari luar Play Store. Lanjutkan hanya bila kamu percaya pada sumber berkasnya."
+      ]
+    ],
+    "komputer_judul": "Lewat komputer, tanpa aplikasi pemasang",
+    "komputer": "Ganti akhiran berkasnya menjadi .zip lalu ekstrak. Sambungkan HP dengan debugging USB aktif, kemudian pasang APK utama bersama pecahan yang cocok dengan satu perintah ini:",
+    "tombol": "Lihat Rakit"
+  },
+  "privasi": {
+    "judul_tab": "Kebijakan privasi Rakit",
+    "deskripsi": "Rakit tidak mengumpulkan atau mengirim data kamu. Penjelasan izin, penyimpanan, dan halaman donasi.",
+    "judul": "Kebijakan privasi Rakit",
+    "berlaku": "Berlaku sejak {tanggal}",
+    "pembuka": "Rakit tidak mengumpulkan, menyimpan di server, atau mengirim data kamu.",
+    "bagian": [
+      [
+        "Data yang dibaca aplikasi",
+        [
+          "Rakit membaca berkas aplikasi di penyimpanan, daftar aplikasi terpasang yang punya ikon di menu aplikasi, dan informasi HP seperti versi Android dan prosesor. Semuanya dipakai untuk menampilkan, memeriksa, memasang, dan mengekspor aplikasi.",
+          "Daftar itu hanya disimpan di HP kamu dan tidak ikut cadangan awan. Rakit tidak punya izin internet."
+        ]
+      ],
+      [
+        "Iklan dan pelacakan",
+        [
+          "Tidak ada iklan, analitik, atau pelapor galat pihak ketiga."
+        ]
+      ],
+      [
+        "Izin",
+        [
+          "Akses berkas dipakai untuk mencari dan membaca berkas aplikasi, serta menyimpan hasil ekspor. Izin memasang dipakai hanya saat kamu mengetuk Pasang. Permintaan menghapus aplikasi selalu dikonfirmasi oleh Android. Notifikasi dipakai untuk menampilkan kemajuan. Semua izin bisa dicabut di setelan Android."
+        ]
+      ],
+      [
+        "Berbagi atas permintaanmu",
+        [
+          "Saat kamu mengetuk Bagikan, berkas atau teks diserahkan ke aplikasi yang kamu pilih. Setelah itu, kebijakan aplikasi tersebut yang berlaku."
+        ]
+      ],
+      [
+        "Donasi",
+        [
+          "Tombol dukungan membuka halaman SociaBuzz di browser. Pembayarannya diurus SociaBuzz dengan kebijakan privasinya sendiri."
+        ]
+      ],
+      [
+        "Menghapus data",
+        [
+          "Copot Rakit atau hapus datanya lewat setelan Android. Berkas yang sudah kamu ekspor tetap ada."
+        ]
+      ],
+      [
+        "Perubahan",
+        [
+          "Kalau kebijakan ini berubah, versi barunya dimuat di laman ini dengan tanggal baru."
+        ]
+      ]
+    ]
+  }
+}

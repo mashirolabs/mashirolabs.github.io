@@ -1,0 +1,111 @@
+{
+  "kode": "id",
+  "nama": "Indonesia",
+  "og": "id_ID",
+  "arah": "ltr",
+  "awalan": "id/",
+  "umum": {
+    "lewati": "Langsung ke isi",
+    "menu_aplikasi": "Aplikasi",
+    "menu_panduan": "Panduan",
+    "bahasa": "Bahasa",
+    "tawaran": "Situs ini juga tersedia dalam bahasa Indonesia",
+    "unduh": "Unduh APK",
+    "uptodown": "Unduh di Uptodown",
+    "segera": "Segera hadir",
+    "segera_isi": "Rakit masih diuji. Tombol unduh akan muncul di sini begitu versi pertamanya terbit.",
+    "dukung": "Dukung lewat SociaBuzz",
+    "kaki": "Aplikasi Android gratis, tanpa iklan.",
+    "privasi": "Kebijakan privasi",
+    "kontak": "Kontak",
+    "salah": "Laman tidak ditemukan",
+    "salah_isi": "Alamatnya mungkin salah ketik atau lamannya sudah dipindah.",
+    "ke_beranda": "Ke beranda",
+    "menu_beranda": "Beranda",
+    "jejak": "Jejak laman",
+    "semua_aplikasi": "Semua aplikasi",
+    "kaki_aplikasi": "Aplikasi",
+    "kaki_bantuan": "Bantuan",
+    "kaki_tentang": "MasHIRO Labs",
+    "kirim_email": "Kirim email",
+    "privasi_situs": "Privasi situs",
+    "merek_dagang": "Android adalah merek dagang Google LLC.",
+    "hak": "Hak cipta dilindungi.",
+    "android_ke_atas": "Android {android} ke atas",
+    "lihat_aplikasi": "Lihat {nama}"
+  },
+  "beranda": {
+    "judul_tab": "MasHIRO Labs: aplikasi Android gratis tanpa iklan",
+    "deskripsi": "MasHIRO Labs membuat aplikasi Android yang gratis, tanpa iklan, dan tanpa pembelian di dalam aplikasi. Mulai dari Rakit, pemasang XAPK, APKM, dan APKS.",
+    "judul": "Aplikasi Android yang gratis, tanpa iklan",
+    "pembuka": "MasHIRO Labs membuat alat kecil yang menyelesaikan satu masalah sampai tuntas. Semua fiturnya terbuka untuk semua orang.",
+    "lihat": "Kenalan dengan Rakit",
+    "gambar": "Rak ubin putih dengan ikon aplikasi MasHIRO Labs",
+    "app_judul": "Rakit memasang berkas aplikasi yang bukan APK biasa",
+    "app_isi": "Buka XAPK, APKM, atau APKS dan pasang bagian yang cocok untuk HP kamu. Kalau gagal, Rakit menjelaskan sebabnya dan langkah berikutnya.",
+    "app_tombol": "Lihat Rakit",
+    "janji_judul": "Yang selalu berlaku di setiap aplikasi kami",
+    "janji": [
+      [
+        "ban",
+        "Tanpa iklan",
+        "Tidak ada iklan, langganan, atau pembelian di dalam aplikasi."
+      ],
+      [
+        "eye-off",
+        "Tanpa pelacak",
+        "Tidak ada analitik. Aplikasi kami tidak mengumpulkan data kamu."
+      ],
+      [
+        "lock-open",
+        "Tanpa fitur terkunci",
+        "Donasi tidak membuka fitur apa pun, karena semuanya sudah terbuka."
+      ]
+    ],
+    "dukung_judul": "Terbantu? Kamu bisa ikut mendukung",
+    "dukung_isi": "Donasi membantu pengembangan aplikasi kami tetap berjalan. Semua fitur tetap terbuka untuk semua orang, dengan atau tanpa donasi.",
+    "lihat_semua": "Lihat semua aplikasi",
+    "lain_judul": "Aplikasi lainnya",
+    "panduan_judul": "Panduan singkat",
+    "panduan_isi": "Jawaban langkah demi langkah untuk masalah yang sering ditemui."
+  },
+  "slug": {
+    "katalog": "aplikasi",
+    "privasi_situs": "privasi"
+  },
+  "katalog": {
+    "judul_tab": "Aplikasi Android gratis tanpa iklan | MasHIRO Labs",
+    "deskripsi": "Daftar aplikasi Android buatan MasHIRO Labs. Semuanya gratis, tanpa iklan, dan tanpa pembelian di dalam aplikasi.",
+    "judul": "Semua aplikasi",
+    "pembuka": "Setiap aplikasi punya laman sendiri dengan rincian, izin, dan cara memasangnya.",
+    "catatan": "Aplikasi baru akan muncul di laman ini."
+  },
+  "privasi_situs": {
+    "judul_tab": "Kebijakan privasi situs MasHIRO Labs",
+    "deskripsi": "Situs MasHIRO Labs tidak memakai cookie atau analitik. Penjelasan soal hosting, donasi, email, dan kebijakan tiap aplikasi.",
+    "judul": "Privasi di situs ini",
+    "pembuka": "Situs ini tidak memakai cookie, analitik, atau iklan.",
+    "bagian": [
+      [
+        "Yang dicatat saat kamu berkunjung",
+        [
+          "Situs ini disimpan di GitHub Pages, dan GitHub mencatat alamat IP pengunjung untuk keamanan. Huruf dan skripnya dimuat dari situs ini sendiri, bukan dari pihak lain."
+        ]
+      ],
+      [
+        "Donasi",
+        [
+          "Tombol dukungan membuka halaman SociaBuzz. Pembayarannya diurus SociaBuzz dengan kebijakan privasinya sendiri."
+        ]
+      ],
+      [
+        "Email",
+        [
+          "Kalau kamu mengirim email, alamat dan isi pesanmu hanya dipakai untuk membalas."
+        ]
+      ]
+    ],
+    "aplikasi": "Kebijakan tiap aplikasi",
+    "kontak_isi": "Pertanyaan soal privasi bisa dikirim ke alamat ini:"
+  }
+}
