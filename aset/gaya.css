@@ -11,10 +11,13 @@ h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
 h1{font-size:clamp(34px,5.4vw,60px);line-height:1.06;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
 h2{font-size:clamp(26px,3.3vw,38px);line-height:1.15;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
 h3{font-size:18px;line-height:1.35;font-weight:600}
+[dir=rtl] .arah{transform:scaleX(-1)}
+:lang(ar),:lang(th),:lang(ja),:lang(zh),:lang(ko),:lang(ar) *,:lang(th) *,:lang(ja) *,:lang(zh) *,:lang(ko) *{letter-spacing:0!important}
+:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
 a{color:inherit}a:focus-visible,summary:focus-visible,.geser:focus-visible{outline:3px solid var(--aksen);outline-offset:3px;border-radius:12px}
 img{display:block;max-width:100%;height:auto}.i{width:22px;height:22px;flex:none}
 .besar{font-size:clamp(17px,1.6vw,20px);line-height:1.55}.kecil{font-size:14px;color:var(--redup)}
-.lewati{position:absolute;left:-999px}.lewati:focus{left:16px;top:16px;z-index:9;background:var(--aksen);color:var(--di-aksen);padding:12px 20px;border-radius:99px}
+.lewati{position:absolute;inset-inline-start:-999px}.lewati:focus{inset-inline-start:16px;top:16px;z-index:9;background:var(--aksen);color:var(--di-aksen);padding:12px 20px;border-radius:99px}
 .tawaran{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;background:var(--tinta);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px}.tawaran[hidden]{display:none}
 
 header{display:flex;align-items:center;gap:8px;max-width:1240px;margin:auto;padding:14px max(4vw,16px)}
