@@ -7,7 +7,7 @@ Situs statis tanpa pustaka luar. Bangun dengan `python3 bangun.py`, lalu terbitk
 - `aplikasi/<nama>/`: satu folder per aplikasi. `aplikasi.json` berisi data teknis dan rilis, `<bahasa>.json` berisi teks laman, panduan, dan kebijakan privasinya.
 - Gambar tiap aplikasi ada di `aset/<nama>/`: `ikon.svg` dan tangkapan layar.
 
-Rilis baru: isi `rilis` di `aplikasi.json`. Selama kosong, laman menampilkan "Segera hadir".
+Rilis baru: isi `rilis` di `aplikasi.json`. Selama kosong, laman menampilkan "Segera hadir". APK ditaruh di `unduh/` dan dilayani situs ini juga; build berhenti bila SHA-256 atau ukurannya tidak cocok.
 `{"versi": "1.0.0", "tanggal": "2027-01-15", "ukuran_mb": 12.5, "sha256": "...", "unduh": "https://...", "catatan": {"id": ["..."], "en": ["..."]}}`
 
 Aplikasi baru: salin folder `aplikasi/rakit`, ganti isinya, tambahkan gambar, lalu tambahkan namanya ke `aplikasi` di `situs.json`. Bagian `gagal`, `format`, dan `komputer` boleh dihapus bila tidak cocok.

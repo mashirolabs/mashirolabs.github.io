@@ -5,7 +5,7 @@
   python3 bangun.py --pratinjau    semua laman dalam satu index.html, untuk artifact
   python3 bangun.py --contoh-rilis mengisi data rilis palsu untuk memeriksa tampilan setelah terbit (jangan diterbitkan)
 """
-import base64, copy, html, json, os, re, shutil, sys
+import base64, copy, hashlib, html, json, os, re, shutil, sys
 from pathlib import Path
 
 AKAR = Path(__file__).parent
@@ -43,6 +43,9 @@ def periksa():
     for a, x in APL.items():
         if r := x["rilis"]:
             assert r["unduh"].startswith("https://") and re.fullmatch(r"[0-9a-f]{64}", r["sha256"]) and set(r["catatan"]) >= set(ISI), f"Data rilis {a} belum lengkap"
+            if r["unduh"].startswith(SITUS["alamat"] + "/unduh/"):
+                isi = (AKAR / r["unduh"].removeprefix(SITUS["alamat"] + "/")).read_bytes()
+                assert hashlib.sha256(isi).hexdigest() == r["sha256"] and abs(len(isi) / 1e6 - r["ukuran_mb"]) < 0.1, f"Berkas unduhan {a} tidak cocok dengan SHA-256 atau ukurannya"
 
 
 def e(t): return html.escape(str(t), quote=True)
@@ -279,6 +282,7 @@ def bangun():
     periksa()
     if KELUAR.exists(): shutil.rmtree(KELUAR)
     shutil.copytree(AKAR / "aset", KELUAR / "aset")
+    if (AKAR / "unduh").exists(): shutil.copytree(AKAR / "unduh", KELUAR / "unduh")
     shutil.copy(AKAR / "gaya.css", KELUAR / "aset/gaya.css")
     if PRATINJAU: return pratinjau()
     peta = []

@@ -166,7 +166,7 @@
     "pasang": [
       [
         "Download the APK",
-        "Get it from this page or from Uptodown. It's the same file."
+        "Tap the download button at the top of this page."
       ],
       [
         "Allow the install",
@@ -251,7 +251,7 @@
       ],
       [
         "Why isn't it on Google Play yet?",
-        "Rakit is released on this site and Uptodown first, until it's stable. Google Play will follow."
+        "Rakit is released outside Google Play first, until it's stable. The Play version will follow."
       ]
     ],
     "ringkas": "Install XAPK, APKM, and APKS files, and export apps you've already installed.",
