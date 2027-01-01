@@ -6,6 +6,26 @@
     "armeabi-v7a",
     "x86_64"
   ],
-  "rilis": null,
+  "rilis": {
+    "versi": "0.2.6",
+    "tanggal": "2027-01-01",
+    "ukuran_mb": 11.0,
+    "sha256": "f74e576faa848e36a8bc77e5fe24f70435945d8c42dade3094891484b687fec2",
+    "unduh": "https://mashirolabs.github.io/unduh/Rakit-0.2.6.apk",
+    "catatan": {
+      "id": [
+        "Rilis publik pertama Rakit.",
+        "Memasang APK, APKS, XAPK, dan APKM, termasuk yang dibungkus ZIP, RAR, atau 7Z.",
+        "Data game (OBB) yang disimpan terpisah dari APK-nya ikut ditemukan dan dipasang.",
+        "Versi aplikasi tampil langsung di daftar berkas."
+      ],
+      "en": [
+        "The first public release of Rakit.",
+        "Installs APK, APKS, XAPK, and APKM files, including ones packed in a ZIP, RAR, or 7Z.",
+        "Finds and installs game data (OBB) stored separately from its APK.",
+        "Shows the app version right in the file list."
+      ]
+    }
+  },
   "uptodown": null
 }
