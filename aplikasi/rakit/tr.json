@@ -1,0 +1,398 @@
+{
+  "nama": "Rakit",
+  "slug": {
+    "panduan": "xapk-nasil-yuklenir",
+    "privasi": "gizlilik-politikasi"
+  },
+  "laman": {
+    "judul_tab": "Rakit: Android için XAPK, APKM ve split APK yükleyici",
+    "deskripsi": "Android {android} ve üzeri için ücretsiz XAPK ve split APK yükleyici. XAPK, APKM, APKS yükle, hatanın nedenini gör, uygulama dışa aktar.",
+    "judul": "Rakit: XAPK & Split Installer",
+    "pembuka": "Android'e XAPK, APKM ve APKS dosyaları yükle, elindeki uygulamaları dışa aktar.",
+    "lencana": [
+      "Ücretsiz",
+      "Reklamsız",
+      "Android {android} ve üzeri"
+    ],
+    "layar_judul": "İçine bir bak",
+    "layar_catatan": "Görsellerdeki uygulama ve dosya adları yalnızca örnektir. Görseller İngilizce arayüzü gösterir.",
+    "layar": [
+      [
+        "beranda",
+        "Telefonundaki uygulama dosyalarını kendisi bulur",
+        "Rakit ana ekranı: telefonun mimarisi, boş alan ve bulunan uygulama dosyaları listesi"
+      ],
+      [
+        "rincian",
+        "Yüklemeden önce dosyada ne olduğunu gör",
+        "Rakit'te bir XAPK dosyasının ayrıntıları: kimliği ve telefonla uyumu"
+      ],
+      [
+        "gagal",
+        "Başarısız yüklemeler çözümüyle birlikte açıklanır",
+        "Uygulamanın daha yeni bir Android istediğini anlatan Rakit penceresi"
+      ],
+      [
+        "ekspor",
+        "Yüklü uygulamaları dışa aktar",
+        "Yüklü uygulamalar listesiyle Rakit dışa aktarma sekmesi"
+      ],
+      [
+        "perangkat",
+        "Telefon bilgileri tek sayfada",
+        "Özet, işlemci ve bellek bilgisiyle Rakit cihaz sayfası"
+      ]
+    ],
+    "tentang_judul": "Dosya neden yüklenmiyor?",
+    "tentang": [
+      "Birçok uygulama artık parçalar halinde geliyor: bir temel APK ile belirli işlemci, ekran ve dillere ait parçalar. Bunlar XAPK, APKM ya da APKS dosyasına paketlenir ve Android bunları doğrudan açamaz.",
+      "Rakit dosyayı okur, telefonuna uyan parçaları seçer ve yüklemesi için Android'e verir. Android her seferinde yine onayını ister."
+    ],
+    "fitur_judul": "Rakit neler yapar",
+    "fitur": [
+      [
+        "scan-search",
+        "Dosyaları kendisi bulur",
+        "Rakit depolamada ve SD kartta uygulama dosyası arar. Onları içeriğinden tanır, bu yüzden adı değiştirilmiş dosyalar da doğru okunur."
+      ],
+      [
+        "list-checks",
+        "Yüklemeden önce denetler",
+        "Android sürümü, işlemci, boş alan, imza ve dosyanın eksiksiz olup olmadığı önceden denetlenir."
+      ],
+      [
+        "package-plus",
+        "Doğru parçaları yükler",
+        "Parçalar otomatik seçilir. Ne yaptığını biliyorsan seçimi değiştirebilirsin."
+      ],
+      [
+        "package-open",
+        "Arşivleri açar",
+        "İçinde uygulama olan ZIP, RAR ve 7Z dosyalarını, parolalı olsalar bile aç."
+      ],
+      [
+        "folder-output",
+        "Uygulama dışa aktarır",
+        "Yüklü bir uygulamayı yedek ya da başka telefona taşımak için APK veya APKS olarak kaydet."
+      ],
+      [
+        "shield-check",
+        "Şüpheli işaretleri gösterir",
+        "Rakit hassas izinleri ve olağan dışı imzaları belirtir. Bu denetim antivirüsün yerini tutmaz."
+      ]
+    ],
+    "gagal_judul": "Yüklenmedi mi? Nedenini öğren",
+    "gagal_isi": "Android çoğu zaman yalnızca \"Uygulama yüklenmedi\" der. Rakit nedeni ve yapabileceklerini söyler.",
+    "gagal_kepala": [
+      "Neden",
+      "Ne yapmalı"
+    ],
+    "gagal": [
+      [
+        "Yanlış işlemci türü",
+        "Telefonunun işlemcisine uygun sürümü bul. Mimari adını kopyalayabilirsin."
+      ],
+      [
+        "Android sürümün çok eski",
+        "Yapabiliyorsan Android'i güncelle ya da uygulamanın eski sürümünü ara."
+      ],
+      [
+        "Bu uygulama çok eski",
+        "Uygulamanın daha yeni bir sürümünü ara."
+      ],
+      [
+        "Yüklü uygulamayla çakışıyor",
+        "Önce yüklü uygulamayı yedek olarak dışa aktar, sonra kaldırıp yeniden yükle. Verileri silinecek."
+      ],
+      [
+        "Dosya eksik",
+        "Paketin tamamını yeniden indir."
+      ],
+      [
+        "Yeterli alan yok",
+        "Kullanmadığın dosya ve uygulamaları kaldırıp yeniden dene."
+      ],
+      [
+        "Dosya bozuk",
+        "Dosyayı yeniden indir, tercihen başka bir kaynaktan."
+      ]
+    ],
+    "format_judul": "Desteklenen biçimler",
+    "format_kepala": [
+      "Biçim",
+      "Nedir",
+      "Rakit'te"
+    ],
+    "format_ya": "Yüklenebilir",
+    "format_tidak": "Yalnızca tanınır",
+    "format": [
+      [
+        "APK",
+        "Tam bir uygulama",
+        true
+      ],
+      [
+        "APKS",
+        "Parçalara bölünmüş uygulama",
+        true
+      ],
+      [
+        "XAPK",
+        "APKS gibi, bazen oyun verisiyle (OBB)",
+        true
+      ],
+      [
+        "APKM",
+        "APKMirror paketi. Eski kilitli olanlar açılmaz",
+        true
+      ],
+      [
+        "ZIP, RAR, 7Z",
+        "Yukarıdaki biçimlerden birini içeren arşiv",
+        true
+      ],
+      [
+        "AAB",
+        "Geliştirici yükleme dosyası, önce bilgisayarda dönüştürülmeli",
+        false
+      ],
+      [
+        "DEX, JAR, AAR",
+        "Uygulama değil, kod parçaları",
+        false
+      ]
+    ],
+    "pasang_judul": "Rakit nasıl yüklenir",
+    "pasang": [
+      [
+        "APK'yı indir",
+        "Bu sayfanın üstündeki indirme düğmesine dokun."
+      ],
+      [
+        "Yüklemeye izin ver",
+        "Android, tarayıcından ya da dosya yöneticinden uygulama yüklemek için izin ister."
+      ],
+      [
+        "Rakit'i aç",
+        "Kısa eğitimi izle ya da atla."
+      ],
+      [
+        "Dosya seç",
+        "Uyumlu bir dosyada \"Install\"a dokun, Android sorunca onayla."
+      ]
+    ],
+    "pasang_tautan": "XAPK yükleme için tam rehber",
+    "izin_judul": "İstediği izinler ve nedenleri",
+    "izin_isi": "Rakit'in internet izni yok, bu yüzden kendi başına hiçbir şey gönderemez.",
+    "izin": [
+      [
+        "Uygulama yükleme",
+        "Seçtiğin dosyaları yükler."
+      ],
+      [
+        "Tüm dosyalara erişim",
+        "Android 11 ve üzerinde uygulama dosyalarını otomatik bulur. Reddedip dosyaları kendin seçebilirsin."
+      ],
+      [
+        "Depolamayı okuma ve yazma",
+        "Aynı amaç, Android 10 ve altında."
+      ],
+      [
+        "Uygulama kaldırmayı isteme",
+        "Yüklü sürümle çakışma olunca Rakit'in kaldırmayı önermesini sağlar. Android her zaman onay ister."
+      ],
+      [
+        "Bildirimler",
+        "Büyük dosyalar yüklenirken ilerlemeyi gösterir."
+      ]
+    ],
+    "rincian_judul": "Uygulama ayrıntıları",
+    "rincian": {
+      "versi": "Sürüm",
+      "tanggal": "Yayın tarihi",
+      "ukuran": "İndirme boyutu",
+      "android": "En düşük Android",
+      "android_nilai": "{android}",
+      "arsitektur": "Mimari",
+      "bahasa": "Uygulama dilleri",
+      "bahasa_nilai": "Endonezce, İngilizce",
+      "harga": "Fiyat",
+      "harga_nilai": "Ücretsiz, reklam ve satın alma yok",
+      "pembuat": "Geliştirici",
+      "paket": "Paket adı",
+      "sha": "APK dosyasının SHA-256 değeri"
+    },
+    "catatan_judul": "{versi} sürümündeki yenilikler",
+    "tanya_judul": "Sık sorulan sorular",
+    "tanya": [
+      [
+        "XAPK dosyası nedir?",
+        "XAPK, bir Android uygulamasını belirli işlemci parçaları ya da oyun verisi gibi ekleriyle birlikte tutan bir arşivdir. Tek bir APK olmadığı için Android onu doğrudan yükleyemez."
+      ],
+      [
+        "Rakit root ister mi?",
+        "Hayır. Rakit Android'in resmî yükleme yöntemini kullanır ve her zaman onayın istenir."
+      ],
+      [
+        "OBB verili oyunlar yüklenebilir mi?",
+        "Evet, birçok telefonda. Telefonun OBB klasörünü kilitliyorsa Rakit veriyi başka klasöre kaydeder ve nasıl taşıyacağını anlatır."
+      ],
+      [
+        "Uygulama verileri ve oturumlar da dışa aktarılır mı?",
+        "Hayır. Dışa aktarımda yalnızca uygulama bulunur. Android, sıradan uygulamaların başka uygulamaların verisini kopyalamasına izin vermez."
+      ],
+      [
+        "Rakit bir dosyanın sorunsuz olduğunu garanti eder mi?",
+        "Hayır. Rakit yalnızca şüpheli görünenleri işaretler. Uygulamaları yine güvendiğin kaynaklardan indir."
+      ],
+      [
+        "Rakit indirilecek uygulama sunar mı?",
+        "Hayır. Rakit yalnızca telefonunda zaten olan dosyaları yükler."
+      ],
+      [
+        "Neden henüz Google Play'de yok?",
+        "Rakit kararlı olana kadar önce Google Play dışında yayımlanıyor. Play sürümü sonra gelecek."
+      ]
+    ],
+    "ringkas": "XAPK, APKM ve APKS dosyaları yükle, yüklü uygulamaları dışa aktar.",
+    "kategori": "Araçlar",
+    "fakta": {
+      "kategori": "Kategori",
+      "status": "Durum",
+      "status_uji": "Hâlâ testte"
+    },
+    "bagian_label": "Bu sayfada",
+    "bagian": {
+      "layar": "Ekran görüntüleri",
+      "fitur": "Özellikler",
+      "gagal": "Yükleme hataları",
+      "format": "Biçimler",
+      "pasang": "Nasıl yüklenir",
+      "izin": "İzinler",
+      "rincian": "Ayrıntılar",
+      "tanya": "SSS"
+    }
+  },
+  "panduan": {
+    "judul_tab": "Android'de XAPK nasıl yüklenir, hata nasıl çözülür",
+    "deskripsi": "XAPK dosyasını Android'e rootsuz yükle. XAPK içinde ne olduğunu ve \"Uygulama yüklenmedi\" dahil yükleme hatalarının çözümünü öğren.",
+    "judul": "Android'de XAPK dosyası nasıl yüklenir",
+    "pembuka": "XAPK'ya dokunarak yükleyemezsin, çünkü içinde birden çok dosya var. Rakit gibi bir yükleyici gerekir; root gerekmez.",
+    "langkah_judul": "Yükleme adımları",
+    "langkah": [
+      [
+        "Rakit'i yükle",
+        "Rakit sayfasını aç, APK'yı indir ve Android sorunca yüklemeye izin ver."
+      ],
+      [
+        "XAPK'yı güvendiğin bir kaynaktan indir",
+        "İndirmenin bitmesini bekle. Yarıda kalan indirme sık görülen bir hata nedenidir."
+      ],
+      [
+        "Dosyayı Rakit'te aç",
+        "Rakit dosyayı ana sayfada gösterir. Dosya yöneticinden ya da mesajlaşma uygulamandan Birlikte aç, sonra Rakit de seçebilirsin."
+      ],
+      [
+        "Durumunu kontrol et",
+        "\"Compatible\", Android sürümü ve işlemcinin uyduğu anlamına gelir. Dosya uyumsuzsa düğme \"Why?\" olur."
+      ],
+      [
+        "\"Install\"a dokun",
+        "Android sorunca onayla, sonra uygulamayı aç."
+      ]
+    ],
+    "isi_judul": "XAPK dosyasının içinde ne var?",
+    "isi": [
+      [
+        "Temel APK",
+        "Uygulamanın özü. Her zaman yüklenir."
+      ],
+      [
+        "İşlemci parçaları",
+        "arm64-v8a, armeabi-v7a ya da x86_64 için kod. Telefonuna yalnızca biri gerekir."
+      ],
+      [
+        "Ekran ve dil parçaları",
+        "Belirli bir ekran yoğunluğu için görseller ve her dil için metinler."
+      ],
+      [
+        "OBB verisi",
+        "Harita ve ses gibi büyük oyun verileri. Her XAPK'da bulunmaz."
+      ]
+    ],
+    "masalah_judul": "Yükleme başarısız olursa",
+    "masalah": [
+      [
+        "\"Uygulama yüklenmedi\" görüyorsun",
+        "Genelde parçalar eksiktir, işlemci uymuyordur ya da aynı uygulama başka geliştiricinin imzasıyla yüklüdür. Nedeni görmek için dosyayı Rakit'te aç."
+      ],
+      [
+        "Adını .apk yapmak işe yaramıyor",
+        "Ad değiştirmek içeriği değiştirmez. XAPK yine arşivdir ve Android yine reddeder."
+      ],
+      [
+        "Oyun ek indirme istiyor",
+        "OBB verisi kopyalanmamış olabilir. Telefonun izin verirse Rakit kopyalar, vermezse hangi klasörü taşıyacağını söyler."
+      ],
+      [
+        "Android bilinmeyen kaynak uyarısı veriyor",
+        "Play Store dışı uygulamalarda bu normaldir. Yalnızca dosyanın geldiği yere güveniyorsan devam et."
+      ]
+    ],
+    "komputer_judul": "Bilgisayarla, yükleyici uygulama olmadan",
+    "komputer": "Dosyanın uzantısını .zip yapıp çıkar. USB hata ayıklaması açık telefonunu bağla ve temel APK'yı uygun parçalarla birlikte şu komutla yükle:",
+    "tombol": "Rakit'i incele"
+  },
+  "privasi": {
+    "judul_tab": "Rakit gizlilik politikası",
+    "deskripsi": "Rakit verilerini toplamaz ve göndermez. İzinleri, telefonunda neler saklandığını ve bağış sayfasını oku.",
+    "judul": "Rakit gizlilik politikası",
+    "berlaku": "Yürürlük tarihi: {tanggal}",
+    "pembuka": "Rakit verilerini toplamaz, sunucuda saklamaz ve hiçbir yere göndermez.",
+    "bagian": [
+      [
+        "Uygulamanın okuduğu veriler",
+        [
+          "Rakit depolamadaki uygulama dosyalarını, uygulama menüsünde simgesi olan yüklü uygulamaların listesini ve Android sürümü ile işlemci gibi telefon bilgilerini okur. Hepsi uygulamaları göstermek, denetlemek, yüklemek ve dışa aktarmak için kullanılır.",
+          "Bu listeler yalnızca telefonunda tutulur ve bulut yedeklerine girmez. Rakit'in internet izni yoktur."
+        ]
+      ],
+      [
+        "Reklam ve izleme",
+        [
+          "Reklam, analiz ve üçüncü taraf çökme raporu yoktur."
+        ]
+      ],
+      [
+        "İzinler",
+        [
+          "Dosya erişimi uygulama dosyalarını bulup okumak ve dışa aktarımları kaydetmek için kullanılır. Yükleme izni yalnızca \"Install\"a dokunduğunda kullanılır. Kaldırma isteğini her zaman Android onaylatır. Bildirimler ilerlemeyi gösterir. Her izni Android ayarlarından geri alabilirsin."
+        ]
+      ],
+      [
+        "Senin isteğinle paylaşım",
+        [
+          "Paylaş'a dokunduğunda dosya ya da metin seçtiğin uygulamaya verilir. Bundan sonra o uygulamanın politikası geçerlidir."
+        ]
+      ],
+      [
+        "Bağışlar",
+        [
+          "Destek düğmesi tarayıcında bir SociaBuzz sayfası açar. Ödemeyi SociaBuzz kendi gizlilik politikasına göre işler."
+        ]
+      ],
+      [
+        "Verileri silme",
+        [
+          "Rakit'i kaldır ya da Android ayarlarından verilerini temizle. Dışa aktardığın dosyalar kalır."
+        ]
+      ],
+      [
+        "Değişiklikler",
+        [
+          "Bu politika değişirse yeni sürüm bu sayfada yeni tarihle yayımlanır."
+        ]
+      ]
+    ]
+  }
+}

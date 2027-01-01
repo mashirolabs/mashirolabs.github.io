@@ -1,0 +1,111 @@
+{
+  "kode": "vi",
+  "nama": "Tiếng Việt",
+  "og": "vi_VN",
+  "arah": "ltr",
+  "awalan": "vi/",
+  "umum": {
+    "lewati": "Đến nội dung chính",
+    "menu_aplikasi": "Ứng dụng",
+    "menu_panduan": "Hướng dẫn",
+    "bahasa": "Ngôn ngữ",
+    "tawaran": "Trang này cũng có tiếng Việt",
+    "unduh": "Tải APK",
+    "uptodown": "Tải từ Uptodown",
+    "segera": "Sắp ra mắt",
+    "segera_isi": "Rakit vẫn đang được thử nghiệm. Nút tải sẽ hiện ở đây khi có phiên bản đầu tiên.",
+    "dukung": "Ủng hộ qua SociaBuzz",
+    "kaki": "Ứng dụng Android miễn phí, không quảng cáo.",
+    "privasi": "Chính sách quyền riêng tư",
+    "kontak": "Liên hệ",
+    "salah": "Không tìm thấy trang",
+    "salah_isi": "Có thể địa chỉ bị gõ sai hoặc trang đã được chuyển đi.",
+    "ke_beranda": "Về trang chủ",
+    "menu_beranda": "Trang chủ",
+    "jejak": "Đường dẫn",
+    "semua_aplikasi": "Tất cả ứng dụng",
+    "kaki_aplikasi": "Ứng dụng",
+    "kaki_bantuan": "Trợ giúp",
+    "kaki_tentang": "MasHIRO Labs",
+    "kirim_email": "Gửi email",
+    "privasi_situs": "Quyền riêng tư của trang",
+    "merek_dagang": "Android là nhãn hiệu của Google LLC.",
+    "hak": "Bảo lưu mọi quyền.",
+    "android_ke_atas": "Android {android} trở lên",
+    "lihat_aplikasi": "Xem {nama}"
+  },
+  "beranda": {
+    "judul_tab": "MasHIRO Labs: ứng dụng Android miễn phí, không quảng cáo",
+    "deskripsi": "MasHIRO Labs làm ứng dụng Android miễn phí, không quảng cáo, không mua hàng. Bắt đầu với Rakit, trình cài file XAPK, APKM và APKS.",
+    "judul": "Ứng dụng Android miễn phí, không quảng cáo",
+    "pembuka": "MasHIRO Labs làm những công cụ nhỏ giải quyết trọn vẹn một vấn đề. Mọi tính năng đều mở cho tất cả.",
+    "lihat": "Làm quen với Rakit",
+    "gambar": "Kệ ô trắng chứa biểu tượng các ứng dụng của MasHIRO Labs",
+    "app_judul": "Rakit cài được file ứng dụng không phải APK thông thường",
+    "app_isi": "Mở file XAPK, APKM hoặc APKS và cài các phần hợp với máy. Nếu lỗi, Rakit cho biết vì sao và nên làm gì.",
+    "app_tombol": "Xem Rakit",
+    "janji_judul": "Điều đúng với mọi ứng dụng của chúng tôi",
+    "janji": [
+      [
+        "ban",
+        "No ads",
+        "No ads, subscriptions, or in-app purchases."
+      ],
+      [
+        "eye-off",
+        "Không theo dõi",
+        "Không phân tích. Ứng dụng của chúng tôi không thu thập dữ liệu của bạn."
+      ],
+      [
+        "lock-open",
+        "Không khóa tính năng",
+        "Quyên góp không mở khóa gì cả, vì mọi thứ đã mở sẵn."
+      ]
+    ],
+    "dukung_judul": "Thấy hữu ích? Bạn có thể ủng hộ",
+    "dukung_isi": "Quyên góp giúp các ứng dụng tiếp tục được phát triển. Dù bạn góp hay không, mọi tính năng vẫn mở.",
+    "lihat_semua": "Xem tất cả ứng dụng",
+    "lain_judul": "Ứng dụng khác",
+    "panduan_judul": "Hướng dẫn nhanh",
+    "panduan_isi": "Giải đáp từng bước cho các lỗi thường gặp."
+  },
+  "slug": {
+    "katalog": "ung-dung",
+    "privasi_situs": "quyen-rieng-tu"
+  },
+  "katalog": {
+    "judul_tab": "Ứng dụng Android miễn phí, không quảng cáo | MasHIRO Labs",
+    "deskripsi": "Xem các ứng dụng Android của MasHIRO Labs. Tất cả đều miễn phí, không quảng cáo và không mua trong ứng dụng.",
+    "judul": "Tất cả ứng dụng",
+    "pembuka": "Mỗi ứng dụng có trang riêng với chi tiết, quyền và cách cài đặt.",
+    "catatan": "Ứng dụng mới sẽ xuất hiện ở trang này."
+  },
+  "privasi_situs": {
+    "judul_tab": "Chính sách quyền riêng tư của trang MasHIRO Labs",
+    "deskripsi": "Trang MasHIRO Labs không dùng cookie hay phân tích. Xem về máy chủ, quyên góp, email và chính sách riêng tư của từng ứng dụng.",
+    "judul": "Quyền riêng tư trên trang này",
+    "pembuka": "Trang này không dùng cookie, phân tích hay quảng cáo.",
+    "bagian": [
+      [
+        "Những gì được ghi lại khi bạn truy cập",
+        [
+          "Trang này được lưu trữ trên GitHub Pages, và GitHub ghi lại địa chỉ IP của khách vì lý do bảo mật. Phông chữ và mã lệnh được tải từ chính trang này, không từ bên thứ ba."
+        ]
+      ],
+      [
+        "Quyên góp",
+        [
+          "Nút ủng hộ mở trang SociaBuzz. SociaBuzz xử lý thanh toán theo chính sách riêng tư của họ."
+        ]
+      ],
+      [
+        "Email",
+        [
+          "Nếu bạn gửi email, địa chỉ và nội dung chỉ được dùng để trả lời bạn."
+        ]
+      ]
+    ],
+    "aplikasi": "Chính sách của từng ứng dụng",
+    "kontak_isi": "Câu hỏi về quyền riêng tư xin gửi đến:"
+  }
+}

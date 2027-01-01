@@ -1,0 +1,398 @@
+{
+  "nama": "Rakit",
+  "slug": {
+    "panduan": "cach-cai-file-xapk",
+    "privasi": "chinh-sach-quyen-rieng-tu"
+  },
+  "laman": {
+    "judul_tab": "Rakit: trình cài XAPK, APKM và split APK cho Android",
+    "deskripsi": "Trình cài XAPK và split APK miễn phí cho Android {android} trở lên. Cài XAPK, APKM, APKS, xem vì sao lỗi và xuất ứng dụng.",
+    "judul": "Rakit: XAPK & Split Installer",
+    "pembuka": "Cài file XAPK, APKM và APKS trên Android, và xuất các ứng dụng bạn đang có.",
+    "lencana": [
+      "Miễn phí",
+      "Không quảng cáo",
+      "Android {android} trở lên"
+    ],
+    "layar_judul": "Xem bên trong",
+    "layar_catatan": "Tên ứng dụng và file trong ảnh chỉ là ví dụ. Ảnh chụp giao diện tiếng Anh.",
+    "layar": [
+      [
+        "beranda",
+        "Tự tìm file ứng dụng trong máy bạn",
+        "Màn hình chính của Rakit với kiến trúc máy, dung lượng trống và danh sách file ứng dụng tìm được"
+      ],
+      [
+        "rincian",
+        "Xem trong file có gì trước khi cài",
+        "Chi tiết một file XAPK trong Rakit, gồm thông tin và độ tương thích với máy"
+      ],
+      [
+        "gagal",
+        "Lỗi cài đặt được giải thích kèm cách khắc phục",
+        "Hộp thoại Rakit giải thích ứng dụng cần Android mới hơn"
+      ],
+      [
+        "ekspor",
+        "Xuất ứng dụng đã cài",
+        "Thẻ Xuất trong Rakit với danh sách ứng dụng đã cài"
+      ],
+      [
+        "perangkat",
+        "Thông tin điện thoại trên một trang",
+        "Trang thiết bị trong Rakit với tổng quan, bộ xử lý và bộ nhớ"
+      ]
+    ],
+    "tentang_judul": "Vì sao file không cài được?",
+    "tentang": [
+      "Nhiều ứng dụng nay được chia thành nhiều phần: một APK gốc, cộng các phần cho từng bộ xử lý, màn hình và ngôn ngữ. Chúng được đóng gói thành file XAPK, APKM hoặc APKS mà Android không mở trực tiếp được.",
+      "Rakit đọc file, chọn các phần hợp với máy rồi giao cho Android cài. Lần nào Android cũng vẫn hỏi bạn đồng ý."
+    ],
+    "fitur_judul": "Rakit làm được gì",
+    "fitur": [
+      [
+        "scan-search",
+        "Tự tìm file",
+        "Rakit tìm file ứng dụng trong bộ nhớ và thẻ SD. File được nhận ra theo nội dung, nên đổi tên vẫn đọc đúng."
+      ],
+      [
+        "list-checks",
+        "Kiểm tra trước khi cài",
+        "Phiên bản Android, bộ xử lý, dung lượng trống, chữ ký và độ đầy đủ của file đều được kiểm tra trước."
+      ],
+      [
+        "package-plus",
+        "Cài đúng phần",
+        "Các phần được chọn tự động. Nếu bạn rành, có thể tự đổi lựa chọn."
+      ],
+      [
+        "package-open",
+        "Mở file nén",
+        "Mở file ZIP, RAR và 7Z chứa ứng dụng, kể cả file có mật khẩu."
+      ],
+      [
+        "folder-output",
+        "Xuất ứng dụng",
+        "Lưu ứng dụng đã cài thành APK hoặc APKS để sao lưu hoặc chuyển sang máy khác."
+      ],
+      [
+        "shield-check",
+        "Báo dấu hiệu đáng ngờ",
+        "Rakit chỉ ra quyền nhạy cảm và chữ ký bất thường. Kiểm tra này không thay thế phần mềm diệt virus."
+      ]
+    ],
+    "gagal_judul": "Cài lỗi? Biết ngay vì sao",
+    "gagal_isi": "Android thường chỉ báo \"Ứng dụng chưa được cài đặt\". Rakit nêu nguyên nhân và việc bạn có thể làm.",
+    "gagal_kepala": [
+      "Nguyên nhân",
+      "Nên làm gì"
+    ],
+    "gagal": [
+      [
+        "Sai loại bộ xử lý",
+        "Tìm bản cho bộ xử lý của máy. Bạn có thể sao chép tên kiến trúc."
+      ],
+      [
+        "Android của bạn quá cũ",
+        "Cập nhật Android nếu được, hoặc tìm phiên bản cũ hơn của ứng dụng."
+      ],
+      [
+        "Ứng dụng này quá cũ",
+        "Tìm phiên bản mới hơn của ứng dụng."
+      ],
+      [
+        "Xung đột với ứng dụng đã cài",
+        "Xuất ứng dụng đã cài để sao lưu trước, rồi gỡ và cài lại. Dữ liệu của nó sẽ mất."
+      ],
+      [
+        "File không đầy đủ",
+        "Tải lại trọn gói."
+      ],
+      [
+        "Không đủ dung lượng",
+        "Xóa file hoặc ứng dụng không dùng rồi thử lại."
+      ],
+      [
+        "File bị hỏng",
+        "Tải lại file, nên từ một nguồn khác."
+      ]
+    ],
+    "format_judul": "Định dạng hỗ trợ",
+    "format_kepala": [
+      "Định dạng",
+      "Là gì",
+      "Trong Rakit"
+    ],
+    "format_ya": "Cài được",
+    "format_tidak": "Chỉ nhận biết",
+    "format": [
+      [
+        "APK",
+        "Một ứng dụng trọn vẹn",
+        true
+      ],
+      [
+        "APKS",
+        "Ứng dụng chia thành nhiều phần",
+        true
+      ],
+      [
+        "XAPK",
+        "Giống APKS, đôi khi kèm dữ liệu game (OBB)",
+        true
+      ],
+      [
+        "APKM",
+        "Gói từ APKMirror. Bản cũ bị khóa không mở được",
+        true
+      ],
+      [
+        "ZIP, RAR, 7Z",
+        "File nén chứa một trong các định dạng trên",
+        true
+      ],
+      [
+        "AAB",
+        "File nhà phát triển tải lên, phải chuyển đổi trên máy tính trước",
+        false
+      ],
+      [
+        "DEX, JAR, AAR",
+        "Mảnh mã, không phải ứng dụng",
+        false
+      ]
+    ],
+    "pasang_judul": "Cách cài Rakit",
+    "pasang": [
+      [
+        "Tải APK",
+        "Chạm nút tải ở đầu trang này."
+      ],
+      [
+        "Cho phép cài đặt",
+        "Android hỏi quyền cài ứng dụng từ trình duyệt hoặc trình quản lý file."
+      ],
+      [
+        "Mở Rakit",
+        "Xem hướng dẫn ngắn, hoặc bỏ qua."
+      ],
+      [
+        "Chọn file",
+        "Chạm \"Install\" ở file tương thích, rồi chấp thuận khi Android hỏi."
+      ]
+    ],
+    "pasang_tautan": "Hướng dẫn đầy đủ cách cài file XAPK",
+    "izin_judul": "Các quyền được xin, và lý do",
+    "izin_isi": "Rakit không có quyền internet nên không thể tự gửi gì đi.",
+    "izin": [
+      [
+        "Cài đặt ứng dụng",
+        "Cài các file bạn chọn."
+      ],
+      [
+        "Truy cập mọi file",
+        "Tự tìm file ứng dụng trên Android 11 trở lên. Bạn có thể từ chối và tự chọn file."
+      ],
+      [
+        "Đọc và ghi bộ nhớ",
+        "Cùng mục đích, trên Android 10 trở xuống."
+      ],
+      [
+        "Yêu cầu gỡ ứng dụng",
+        "Cho phép Rakit đề nghị gỡ khi xung đột với bản đã cài. Android luôn hỏi bạn xác nhận."
+      ],
+      [
+        "Thông báo",
+        "Hiện tiến độ khi cài file lớn."
+      ]
+    ],
+    "rincian_judul": "Chi tiết ứng dụng",
+    "rincian": {
+      "versi": "Phiên bản",
+      "tanggal": "Ngày phát hành",
+      "ukuran": "Dung lượng tải",
+      "android": "Android tối thiểu",
+      "android_nilai": "{android}",
+      "arsitektur": "Kiến trúc",
+      "bahasa": "Ngôn ngữ của ứng dụng",
+      "bahasa_nilai": "Tiếng Indonesia, tiếng Anh",
+      "harga": "Giá",
+      "harga_nilai": "Miễn phí, không quảng cáo hay mua hàng",
+      "pembuat": "Nhà phát triển",
+      "paket": "Tên gói",
+      "sha": "SHA-256 của file APK"
+    },
+    "catatan_judul": "Điểm mới ở phiên bản {versi}",
+    "tanya_judul": "Câu hỏi thường gặp",
+    "tanya": [
+      [
+        "File XAPK là gì?",
+        "XAPK là file nén chứa một ứng dụng Android cùng các phần kèm theo, như phần cho từng bộ xử lý hoặc dữ liệu game. Vì không phải một APK đơn nên Android không cài trực tiếp được."
+      ],
+      [
+        "Rakit có cần root không?",
+        "Không. Rakit dùng cách cài chính thức của Android, và bạn luôn được hỏi để chấp thuận."
+      ],
+      [
+        "Có cài được game kèm dữ liệu OBB không?",
+        "Có, trên nhiều máy. Nếu máy khóa thư mục OBB, Rakit lưu dữ liệu vào thư mục khác và chỉ cách chuyển."
+      ],
+      [
+        "Dữ liệu và đăng nhập có được xuất theo không?",
+        "Không. Bản xuất chỉ có ứng dụng. Android không cho ứng dụng thường sao chép dữ liệu của ứng dụng khác."
+      ],
+      [
+        "Rakit có bảo đảm file không có vấn đề không?",
+        "Không. Rakit chỉ đánh dấu những gì đáng ngờ. Bạn vẫn nên tải ứng dụng từ nguồn tin cậy."
+      ],
+      [
+        "Rakit có cung cấp ứng dụng để tải không?",
+        "Không. Rakit chỉ cài các file đã có trong máy."
+      ],
+      [
+        "Sao chưa có trên Google Play?",
+        "Rakit phát hành ngoài Google Play trước, cho đến khi ổn định. Bản trên Play sẽ có sau."
+      ]
+    ],
+    "ringkas": "Cài file XAPK, APKM, APKS và xuất ứng dụng đã cài.",
+    "kategori": "Công cụ",
+    "fakta": {
+      "kategori": "Thể loại",
+      "status": "Tình trạng",
+      "status_uji": "Đang thử nghiệm"
+    },
+    "bagian_label": "Trên trang này",
+    "bagian": {
+      "layar": "Ảnh chụp",
+      "fitur": "Tính năng",
+      "gagal": "Lỗi cài đặt",
+      "format": "Định dạng",
+      "pasang": "Cách cài",
+      "izin": "Quyền",
+      "rincian": "Chi tiết",
+      "tanya": "Hỏi đáp"
+    }
+  },
+  "panduan": {
+    "judul_tab": "Cách cài file XAPK trên Android và sửa lỗi cài đặt",
+    "deskripsi": "Cài file XAPK trên Android không cần root. Tìm hiểu trong XAPK có gì và cách sửa lỗi cài đặt, kể cả \"Ứng dụng chưa được cài đặt\".",
+    "judul": "Cách cài file XAPK trên Android",
+    "pembuka": "Bạn không thể cài XAPK chỉ bằng cách chạm vào nó, vì bên trong có nhiều file. Bạn cần trình cài như Rakit, và không cần root.",
+    "langkah_judul": "Các bước cài đặt",
+    "langkah": [
+      [
+        "Cài Rakit",
+        "Mở trang Rakit, tải APK rồi cho phép cài khi Android hỏi."
+      ],
+      [
+        "Tải XAPK từ nguồn tin cậy",
+        "Chờ tải xong hẳn. Tải dở dang là nguyên nhân lỗi thường gặp."
+      ],
+      [
+        "Mở file bằng Rakit",
+        "Rakit hiện file ở Trang chủ. Bạn cũng có thể chọn Mở bằng, rồi Rakit, từ trình quản lý file hoặc ứng dụng nhắn tin."
+      ],
+      [
+        "Xem trạng thái",
+        "\"Compatible\" nghĩa là phiên bản Android và bộ xử lý phù hợp. Nếu file không tương thích, nút đổi thành \"Why?\""
+      ],
+      [
+        "Chạm \"Install\"",
+        "Chấp thuận khi Android hỏi, rồi mở ứng dụng."
+      ]
+    ],
+    "isi_judul": "Bên trong file XAPK có gì?",
+    "isi": [
+      [
+        "APK gốc",
+        "Phần lõi của ứng dụng. Luôn được cài."
+      ],
+      [
+        "Phần cho bộ xử lý",
+        "Mã cho arm64-v8a, armeabi-v7a hoặc x86_64. Máy bạn chỉ cần một."
+      ],
+      [
+        "Phần màn hình và ngôn ngữ",
+        "Hình ảnh cho mật độ màn hình cụ thể và chữ cho từng ngôn ngữ."
+      ],
+      [
+        "Dữ liệu OBB",
+        "Dữ liệu game dung lượng lớn như bản đồ, âm thanh. Không phải XAPK nào cũng có."
+      ]
+    ],
+    "masalah_judul": "Nếu cài đặt thất bại",
+    "masalah": [
+      [
+        "Báo \"Ứng dụng chưa được cài đặt\"",
+        "Thường do thiếu phần, sai bộ xử lý, hoặc máy đã có ứng dụng đó do nhà phát triển khác ký. Mở file bằng Rakit để xem nguyên nhân."
+      ],
+      [
+        "Đổi tên thành .apk không được",
+        "Đổi tên không đổi nội dung. XAPK vẫn là file nén nên Android vẫn từ chối."
+      ],
+      [
+        "Game đòi tải thêm",
+        "Có thể dữ liệu OBB chưa được chép. Rakit chép nếu máy cho phép, hoặc chỉ thư mục cần chuyển."
+      ],
+      [
+        "Android cảnh báo nguồn không xác định",
+        "Điều này bình thường với ứng dụng ngoài Play Store. Chỉ tiếp tục nếu bạn tin nguồn của file."
+      ]
+    ],
+    "komputer_judul": "Dùng máy tính, không cần ứng dụng cài",
+    "komputer": "Đổi đuôi file thành .zip rồi giải nén. Nối điện thoại đã bật gỡ lỗi USB, rồi cài APK gốc cùng các phần phù hợp bằng một lệnh:",
+    "tombol": "Xem Rakit"
+  },
+  "privasi": {
+    "judul_tab": "Chính sách quyền riêng tư của Rakit",
+    "deskripsi": "Rakit không thu thập hay gửi dữ liệu của bạn. Xem về các quyền, những gì được lưu trong máy và trang quyên góp.",
+    "judul": "Chính sách quyền riêng tư của Rakit",
+    "berlaku": "Có hiệu lực từ {tanggal}",
+    "pembuka": "Rakit không thu thập dữ liệu của bạn, không lưu trên máy chủ và không gửi đi đâu.",
+    "bagian": [
+      [
+        "Dữ liệu ứng dụng đọc",
+        [
+          "Rakit đọc file ứng dụng trong bộ nhớ, danh sách ứng dụng đã cài có biểu tượng trong menu, và thông tin máy như phiên bản Android và bộ xử lý. Tất cả dùng để hiển thị, kiểm tra, cài và xuất ứng dụng.",
+          "Các danh sách đó chỉ lưu trong máy bạn và không nằm trong bản sao lưu đám mây. Rakit không có quyền internet."
+        ]
+      ],
+      [
+        "Quảng cáo và theo dõi",
+        [
+          "Không có quảng cáo, phân tích hay báo cáo lỗi của bên thứ ba."
+        ]
+      ],
+      [
+        "Quyền",
+        [
+          "Quyền truy cập file dùng để tìm, đọc file ứng dụng và lưu bản xuất. Quyền cài đặt chỉ dùng khi bạn chạm \"Install\". Android luôn yêu cầu xác nhận khi gỡ ứng dụng. Thông báo dùng để hiện tiến độ. Bạn có thể thu hồi mọi quyền trong cài đặt Android."
+        ]
+      ],
+      [
+        "Chia sẻ theo yêu cầu của bạn",
+        [
+          "Khi bạn chạm Chia sẻ, file hoặc văn bản được chuyển cho ứng dụng bạn chọn. Từ đó áp dụng chính sách của ứng dụng ấy."
+        ]
+      ],
+      [
+        "Quyên góp",
+        [
+          "Nút ủng hộ mở trang SociaBuzz trong trình duyệt. SociaBuzz xử lý thanh toán theo chính sách riêng tư của họ."
+        ]
+      ],
+      [
+        "Xóa dữ liệu",
+        [
+          "Gỡ Rakit hoặc xóa dữ liệu của nó trong cài đặt Android. File đã xuất vẫn được giữ."
+        ]
+      ],
+      [
+        "Thay đổi",
+        [
+          "Nếu chính sách này thay đổi, bản mới sẽ được đăng ở trang này với ngày mới."
+        ]
+      ]
+    ]
+  }
+}

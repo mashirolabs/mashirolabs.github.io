@@ -55,11 +55,16 @@ def ikon(nama):
     return re.sub(r"\s+", " ", s).strip().replace("<svg", '<svg class="i" aria-hidden="true"', 1)
 
 BULAN = {"id": "Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember".split(),
-         "en": "January February March April May June July August September October November December".split()}
+         "en": "January February March April May June July August September October November December".split(),
+         "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(),
+         "pt": "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split(),
+         "ru": "января февраля марта апреля мая июня июля августа сентября октября ноября декабря".split(),
+         "tr": "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split(),
+         "hi": "जनवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर अक्तूबर नवंबर दिसंबर".split()}
+POLA_TANGGAL = {"en": "{b} {h}, {t}", "es": "{h} de {b} de {t}", "pt": "{h} de {b} de {t}", "ru": "{h} {b} {t} г.", "vi": "{h} tháng {m}, {t}"}
 def tanggal(iso, b):
     t, m, h = map(int, iso.split("-"))
-    if b not in BULAN: return iso
-    return f"{BULAN[b][m-1]} {h}, {t}" if b == "en" else f"{h} {BULAN[b][m-1]} {t}"
+    return POLA_TANGGAL.get(b, "{h} {b} {t}").format(h=h, m=m, t=t, b=BULAN[b][m-1] if b in BULAN else m)
 
 class Laman:
     """Satu laman dalam satu bahasa. Laman umum memakai isi/, laman aplikasi memakai aplikasi/<nama>/."""
@@ -93,12 +98,16 @@ class Laman:
     def gambar(s, nama, ket, malas=True, mode="auto", ukuran="(min-width:900px) 290px, 62vw", app=None):
         app = app or s.app
         if not (AKAR / f"aset/{app}").exists(): app = "rakit"  # hanya terjadi pada --contoh-rilis
-        src = lambda n: s.aset(f"{app}/{n}-{s.b}-720.webp")
-        srcset = lambda n: s.aset(f"{app}/{n}-{s.b}-480.webp") + f" 480w, {src(n)} 720w"
+        b = s.layar_bahasa(app)
+        src = lambda n: s.aset(f"{app}/{n}-{b}-720.webp")
+        srcset = lambda n: s.aset(f"{app}/{n}-{b}-480.webp") + f" 480w, {src(n)} 720w"
         n = nama + ("-gelap" if mode == "gelap" else "")
         gelap = f'<source media="(prefers-color-scheme:dark)" srcset="{srcset(nama + "-gelap")}" sizes="{ukuran}">' if mode == "auto" else ""
         return (f'<picture>{gelap}<img src="{src(n)}" srcset="{srcset(n)}" sizes="{ukuran}" width="720" height="1560" '
                 f'alt="{e(ket)}"{" loading=lazy" if malas else ""}></picture>')
+    def layar_bahasa(s, app):
+        """Bahasa tangkapan layar: bahasa laman bila sudah ada gambarnya, selain itu Inggris."""
+        return s.b if (AKAR / f"aset/{app}/beranda-{s.b}-720.webp").exists() else "en"
     def ikon_app(s, a, kelas="ikon-app"):
         return f'<img class="{kelas}" src="{s.aset(APL[a].get("ikon", a + "/ikon.svg"))}" alt="" width="88" height="88">'
     def hp(s, a, kedua, malas=True):
@@ -107,7 +116,7 @@ class Laman:
     def jejak(s, *naik):
         li = "".join(f'<li><a href="{s.ke(h)}">{e(n)}</a>{ikon("chevron-right")}</li>' for h, n in naik)
         return f'<nav class="jejak" aria-label="{e(s.u["jejak"])}"><ol>{li}<li aria-current="page">{e(s.a["teks"][s.b]["nama"] if s.jenis == "laman" else s.u["menu_panduan"] if s.jenis == "panduan" else s.u["privasi"])}</li></ol></nav>'
-    def angka(s, n): return str(n).replace(".", ",") if s.b == "id" else str(n)
+    def angka(s, n): return str(n) if s.b in ("en", "es", "hi") else str(n).replace(".", ",")
     def dukung(s): return f'<a class="tombol" href="{SITUS["dukungan"]}">{ikon("hand-heart")}{e(s.u["dukung"])}</a>'
     def tombol_unduh(s):
         r = s.a["rilis"]
@@ -141,7 +150,7 @@ class Laman:
             app = {"@type": "SoftwareApplication", "name": s.x["judul"], "alternateName": s.a["teks"][s.b]["nama"], "url": s.alamat(),
                    "description": s.x["deskripsi"].replace("{android}", s.a["android_min"]), "operatingSystem": f'Android {s.a["android_min"]}+',
                    "applicationCategory": "UtilitiesApplication", "inLanguage": ["id", "en"], "author": {"@id": org["@id"]},
-                   "image": f'{SITUS["alamat"]}/aset/{s.app}/ikon-512.png', "screenshot": [f'{SITUS["alamat"]}/aset/{s.app}/{n}-{s.b}-720.webp' for n, *_ in s.x["layar"]],
+                   "image": f'{SITUS["alamat"]}/aset/{s.app}/ikon-512.png', "screenshot": [f'{SITUS["alamat"]}/aset/{s.app}/{n}-{s.layar_bahasa(s.app)}-720.webp' for n, *_ in s.x["layar"]],
                    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
             if r := s.a["rilis"]:
                 app |= {"softwareVersion": r["versi"], "downloadUrl": r["unduh"], "fileSize": f'{r["ukuran_mb"]} MB', "datePublished": r["tanggal"]}
@@ -270,7 +279,7 @@ def pratinjau():
             x = re.sub(r'<a class="tawaran".*?</a>|<script>.*?</script>', "", x, flags=re.S)
             semua += f'<div class="l-{h.split("/")[-1]}" data-laman="{b}-{h.replace("/", "-")}" lang="{b}" hidden>{x}</div>'
     tulis("index.html", f"""<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Pratinjau situs MasHIRO Labs</title>
-<meta name="claude:search" content="Pratinjau situs unduhan MasHIRO Labs: beranda, laman aplikasi Rakit (pemasang XAPK, APKM, APKS), panduan memasang XAPK, dan kebijakan privasi, dalam bahasa Indonesia dan Inggris.">
+<meta name="claude:search" content="Pratinjau situs unduhan MasHIRO Labs: beranda, laman aplikasi Rakit (pemasang XAPK, APKM, APKS), panduan memasang XAPK, dan kebijakan privasi, dalam delapan bahasa.">
 <meta name="viewport" content="width=device-width,initial-scale=1"><style>{css}</style></head><body>{semua}
 <script>{{const d=[...document.querySelectorAll('[data-laman]')],t=()=>{{const n=location.hash.slice(1),k=d.find(x=>x.dataset.laman===n)||d.find(x=>x.dataset.laman==='id-beranda');d.forEach(x=>x.hidden=x!==k);document.documentElement.lang=k.lang;scrollTo(0,0)}};
 addEventListener('hashchange',t);t();document.addEventListener('click',e=>{{const a=e.target.closest('.jangkar a');if(a){{e.preventDefault();a.closest('[data-laman]').querySelector('#'+a.hash.slice(1)).scrollIntoView()}}}})}}</script></body></html>""")
@@ -297,8 +306,8 @@ def bangun():
     tulis(".nojekyll", "")
     shutil.copy(AKAR / "ikon/LISENSI-lucide.txt", KELUAR / "aset/LISENSI-lucide.txt")
     tulis("README.md", f"# {SITUS['nama']}\n\n{SITUS['alamat']}\n\nCabang ini dibuat otomatis. Sumbernya ada di cabang `sumber`.\n")
-    salah = "".join(f'<div lang="{b}"><h1>{e(t["umum"]["salah"])}</h1><p>{e(t["umum"]["salah_isi"])}</p><a class="tombol" href="/{t["awalan"]}">{e(t["umum"]["ke_beranda"])}</a></div>' for b, t in ISI.items())
-    tulis("404.html", f'<!DOCTYPE html><html lang="{SITUS["utama"]}"><head><meta charset="utf-8"><title>404 · {SITUS["nama"]}</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="stylesheet" href="/aset/gaya.css"></head><body><header><a class="merek" href="/">{SITUS["nama"]}</a></header><main class="pita salah"><div class="isi sempit">{salah}</div></main></body></html>')
+    salah = "".join(f'<div lang="{b}"{"" if b == SITUS["utama"] else " hidden"}><h1>{e(t["umum"]["salah"])}</h1><p>{e(t["umum"]["salah_isi"])}</p><a class="tombol" href="/{t["awalan"]}">{e(t["umum"]["ke_beranda"])}</a></div>' for b, t in ISI.items())
+    tulis("404.html", f'<!DOCTYPE html><html lang="{SITUS["utama"]}"><head><meta charset="utf-8"><title>404 · {SITUS["nama"]}</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="stylesheet" href="/aset/gaya.css"></head><body><header><a class="merek" href="/">{SITUS["nama"]}</a></header><main class="pita salah"><div class="isi sempit">{salah}</div></main><script>for(const b of navigator.languages||[]){{const k=b.slice(0,2).replace("in","id"),d=document.querySelector(`div[lang="${{k}}"]`);if(d){{for(const x of document.querySelectorAll("div[lang]"))x.hidden=x!==d;break}}}}</script></body></html>')
 
 bangun()
 print("Selesai:", KELUAR)

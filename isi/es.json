@@ -1,0 +1,111 @@
+{
+  "kode": "es",
+  "nama": "Español",
+  "og": "es_LA",
+  "arah": "ltr",
+  "awalan": "es/",
+  "umum": {
+    "lewati": "Saltar al contenido",
+    "menu_aplikasi": "Apps",
+    "menu_panduan": "Guías",
+    "bahasa": "Idioma",
+    "tawaran": "Este sitio también está disponible en español",
+    "unduh": "Descargar APK",
+    "uptodown": "Descargar en Uptodown",
+    "segera": "Muy pronto",
+    "segera_isi": "Rakit todavía está en pruebas. El botón de descarga aparecerá aquí cuando salga la primera versión.",
+    "dukung": "Apóyanos en SociaBuzz",
+    "kaki": "Apps para Android gratis y sin anuncios.",
+    "privasi": "Política de privacidad",
+    "kontak": "Contacto",
+    "salah": "Página no encontrada",
+    "salah_isi": "Puede que la dirección esté mal escrita o que la página se haya movido.",
+    "ke_beranda": "Ir al inicio",
+    "menu_beranda": "Inicio",
+    "jejak": "Estás en",
+    "semua_aplikasi": "Todas las apps",
+    "kaki_aplikasi": "Apps",
+    "kaki_bantuan": "Ayuda",
+    "kaki_tentang": "MasHIRO Labs",
+    "kirim_email": "Enviar correo",
+    "privasi_situs": "Privacidad del sitio",
+    "merek_dagang": "Android es una marca comercial de Google LLC.",
+    "hak": "Todos los derechos reservados.",
+    "android_ke_atas": "Android {android} o superior",
+    "lihat_aplikasi": "Ver {nama}"
+  },
+  "beranda": {
+    "judul_tab": "MasHIRO Labs: apps Android gratis y sin anuncios",
+    "deskripsi": "MasHIRO Labs crea apps Android gratis, sin anuncios ni compras. Empieza con Rakit, un instalador de archivos XAPK, APKM y APKS.",
+    "judul": "Apps Android gratis y sin anuncios",
+    "pembuka": "MasHIRO Labs hace herramientas pequeñas que resuelven un problema de principio a fin. Todas las funciones son para todos.",
+    "lihat": "Conoce Rakit",
+    "gambar": "Un estante de fichas blancas con íconos de apps de MasHIRO Labs",
+    "app_judul": "Rakit instala archivos de apps que no son APK comunes",
+    "app_isi": "Abre un archivo XAPK, APKM o APKS e instala las partes que sirven en tu teléfono. Si falla, Rakit te dice por qué y qué hacer.",
+    "app_tombol": "Ver Rakit",
+    "janji_judul": "Lo que se cumple en todas nuestras apps",
+    "janji": [
+      [
+        "ban",
+        "No ads",
+        "No ads, subscriptions, or in-app purchases."
+      ],
+      [
+        "eye-off",
+        "Sin rastreadores",
+        "Sin analíticas. Nuestras apps no recopilan tus datos."
+      ],
+      [
+        "lock-open",
+        "Sin funciones bloqueadas",
+        "Donar no desbloquea nada, porque todo ya está desbloqueado."
+      ]
+    ],
+    "dukung_judul": "¿Te sirvió? Puedes apoyarnos",
+    "dukung_isi": "Las donaciones ayudan a seguir desarrollando las apps. Todas las funciones siguen abiertas, dones o no.",
+    "lihat_semua": "Ver todas las apps",
+    "lain_judul": "Más apps",
+    "panduan_judul": "Guías rápidas",
+    "panduan_isi": "Respuestas paso a paso a problemas comunes."
+  },
+  "slug": {
+    "katalog": "apps",
+    "privasi_situs": "privacidad"
+  },
+  "katalog": {
+    "judul_tab": "Apps Android gratis y sin anuncios | MasHIRO Labs",
+    "deskripsi": "Explora las apps Android de MasHIRO Labs. Todas son gratis, sin anuncios y sin compras dentro de la app.",
+    "judul": "Todas las apps",
+    "pembuka": "Cada app tiene su página, con detalles, permisos y cómo instalarla.",
+    "catatan": "Las apps nuevas aparecerán en esta página."
+  },
+  "privasi_situs": {
+    "judul_tab": "Política de privacidad del sitio de MasHIRO Labs",
+    "deskripsi": "El sitio de MasHIRO Labs no usa cookies ni analíticas. Conoce el alojamiento, las donaciones, el correo y la política de cada app.",
+    "judul": "Privacidad en este sitio",
+    "pembuka": "Este sitio no usa cookies, analíticas ni anuncios.",
+    "bagian": [
+      [
+        "Qué se registra cuando nos visitas",
+        [
+          "Este sitio está alojado en GitHub Pages, y GitHub registra las direcciones IP de los visitantes por seguridad. Las fuentes y los scripts se cargan desde el propio sitio, no desde terceros."
+        ]
+      ],
+      [
+        "Donaciones",
+        [
+          "El botón de apoyo abre una página de SociaBuzz. SociaBuzz procesa el pago según su propia política de privacidad."
+        ]
+      ],
+      [
+        "Correo",
+        [
+          "Si envías un correo, tu dirección y tu mensaje solo se usan para responderte."
+        ]
+      ]
+    ],
+    "aplikasi": "Política de cada app",
+    "kontak_isi": "Puedes enviar tus dudas de privacidad a:"
+  }
+}

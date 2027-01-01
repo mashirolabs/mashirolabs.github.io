@@ -9,7 +9,7 @@ const kartu=(j,s,kanan,bg,w)=>`<div style="display:flex;height:630px;background:
 for(const k of bahasa){const t=JSON.parse(fs.readFileSync(`${A}/isi/${k}.json`));
  await pot(kartu(t.beranda.judul,t.beranda.janji[2][1],`<div style="padding-right:90px">${ubin}</div>`,'#cfe9e8','#17191c'),`bagikan-beranda-${k}.png`,1200,630);
  for(const a of aplikasi){const x=JSON.parse(fs.readFileSync(`${A}/aplikasi/${a}/${k}.json`)).laman;
-  await pot(kartu(x.judul,x.pembuka,`<img src="${a}/beranda-${k}-720.webp" style="width:390px;margin:110px 72px 0 0;border-radius:36px;align-self:flex-start;box-shadow:0 0 0 8px #0d1516">`,'#00565b','#fff'),`bagikan-${a}-${k}.png`,1200,630)}}
+  await pot(kartu(x.judul,x.pembuka,`<img src="${a}/beranda-${fs.existsSync(`${A}/aset/${a}/beranda-${k}-720.webp`)?k:'en'}-720.webp" style="width:390px;margin:110px 72px 0 0;border-radius:36px;align-self:flex-start;box-shadow:0 0 0 8px #0d1516">`,'#00565b','#fff'),`bagikan-${a}-${k}.png`,1200,630)}}
 for(const a of aplikasi)await pot(`<img src="${a}/ikon.svg" width=512>`,a+'/ikon-512.png',512,512);
 for(const n of[192,512])await pot(`<img src="logo.svg" width=${n}>`,`logo-${n}.png`,n,n,1);
 fs.unlinkSync(A+'/aset/_x.html');await b.close()})()

@@ -12,6 +12,8 @@ Rilis baru: isi `rilis` di `aplikasi.json`. Selama kosong, laman menampilkan "Se
 
 Aplikasi baru: salin folder `aplikasi/rakit`, ganti isinya, tambahkan gambar, lalu tambahkan namanya ke `aplikasi` di `situs.json`. Bagian `gagal`, `format`, dan `komputer` boleh dihapus bila tidak cocok.
 
+Tangkapan layar hanya ada untuk bahasa aplikasi yang sudah terbit (`aset/<nama>/beranda-<bahasa>-720.webp`); bahasa lain otomatis memakai yang Inggris. Setelah versi aplikasi berbahasa baru terbit, tambahkan gambarnya, ubah `bahasa_nilai`, kalimat "gambar menunjukkan antarmuka Inggris" di `layar_catatan`, dan nama tombol Inggris ("Install", "Why?") di teks laman.
+
 Bahasa baru: terjemahkan semua `id.json` mengikuti `glosarium.md`, lalu tambahkan kodenya ke `bahasa`. Build berhenti bila ada teks yang kurang.
 
 - `alat/cek.js` memeriksa tautan, lebar layar, gambar, dan area sentuh. Jalankan juga setelah `bangun.py --contoh-rilis`.

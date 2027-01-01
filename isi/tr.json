@@ -1,0 +1,111 @@
+{
+  "kode": "tr",
+  "nama": "Türkçe",
+  "og": "tr_TR",
+  "arah": "ltr",
+  "awalan": "tr/",
+  "umum": {
+    "lewati": "İçeriğe geç",
+    "menu_aplikasi": "Uygulamalar",
+    "menu_panduan": "Rehberler",
+    "bahasa": "Dil",
+    "tawaran": "Bu site Türkçe olarak da okunabilir",
+    "unduh": "APK indir",
+    "uptodown": "Uptodown'dan indir",
+    "segera": "Yakında",
+    "segera_isi": "Rakit hâlâ test ediliyor. İlk sürüm çıkınca indirme düğmesi burada görünecek.",
+    "dukung": "SociaBuzz ile destekle",
+    "kaki": "Reklamsız, ücretsiz Android uygulamaları.",
+    "privasi": "Gizlilik politikası",
+    "kontak": "İletişim",
+    "salah": "Sayfa bulunamadı",
+    "salah_isi": "Adres yanlış yazılmış ya da sayfa taşınmış olabilir.",
+    "ke_beranda": "Ana sayfaya git",
+    "menu_beranda": "Ana sayfa",
+    "jejak": "Sayfa yolu",
+    "semua_aplikasi": "Tüm uygulamalar",
+    "kaki_aplikasi": "Uygulamalar",
+    "kaki_bantuan": "Yardım",
+    "kaki_tentang": "MasHIRO Labs",
+    "kirim_email": "E-posta gönder",
+    "privasi_situs": "Site gizliliği",
+    "merek_dagang": "Android, Google LLC'nin ticari markasıdır.",
+    "hak": "Tüm hakları saklıdır.",
+    "android_ke_atas": "Android {android} ve üzeri",
+    "lihat_aplikasi": "{nama} sayfasını gör"
+  },
+  "beranda": {
+    "judul_tab": "MasHIRO Labs: reklamsız ücretsiz Android uygulamaları",
+    "deskripsi": "MasHIRO Labs, reklamsız ve satın almasız ücretsiz Android uygulamaları yapar. XAPK, APKM ve APKS yükleyicisi Rakit ile başla.",
+    "judul": "Reklamsız, ücretsiz Android uygulamaları",
+    "pembuka": "MasHIRO Labs, tek bir sorunu sonuna kadar çözen küçük araçlar yapar. Her özellik herkese açık.",
+    "lihat": "Rakit ile tanış",
+    "gambar": "MasHIRO Labs uygulama simgelerinin durduğu beyaz karelerden bir raf",
+    "app_judul": "Rakit, sıradan APK olmayan uygulama dosyalarını yükler",
+    "app_isi": "XAPK, APKM ya da APKS dosyası aç ve telefonuna uyan parçaları yükle. Olmazsa Rakit nedenini ve ne yapacağını söyler.",
+    "app_tombol": "Rakit'i incele",
+    "janji_judul": "Her uygulamamızda geçerli olanlar",
+    "janji": [
+      [
+        "ban",
+        "No ads",
+        "No ads, subscriptions, or in-app purchases."
+      ],
+      [
+        "eye-off",
+        "İzleyici yok",
+        "Analiz yok. Uygulamalarımız verilerini toplamaz."
+      ],
+      [
+        "lock-open",
+        "Kilitli özellik yok",
+        "Bağış hiçbir şeyin kilidini açmaz, çünkü her şey zaten açık."
+      ]
+    ],
+    "dukung_judul": "İşine yaradı mı? Bizi destekleyebilirsin",
+    "dukung_isi": "Bağışlar uygulamaların geliştirilmesini sürdürür. Bağış yapsan da yapmasan da her özellik açık kalır.",
+    "lihat_semua": "Tüm uygulamaları gör",
+    "lain_judul": "Diğer uygulamalar",
+    "panduan_judul": "Kısa rehberler",
+    "panduan_isi": "Sık sorunlara adım adım cevaplar."
+  },
+  "slug": {
+    "katalog": "uygulamalar",
+    "privasi_situs": "gizlilik"
+  },
+  "katalog": {
+    "judul_tab": "Reklamsız ücretsiz Android uygulamaları | MasHIRO Labs",
+    "deskripsi": "MasHIRO Labs Android uygulamalarına göz at. Hepsi ücretsiz, reklamsız ve uygulama içi satın almasız.",
+    "judul": "Tüm uygulamalar",
+    "pembuka": "Her uygulamanın ayrıntıları, izinleri ve kurulumu anlatan kendi sayfası var.",
+    "catatan": "Yeni uygulamalar bu sayfada görünecek."
+  },
+  "privasi_situs": {
+    "judul_tab": "MasHIRO Labs web sitesi gizlilik politikası",
+    "deskripsi": "MasHIRO Labs sitesi çerez ve analiz kullanmaz. Barındırma, bağış, e-posta ve her uygulamanın gizlilik politikası hakkında bilgi al.",
+    "judul": "Bu sitede gizlilik",
+    "pembuka": "Bu site çerez, analiz ve reklam kullanmaz.",
+    "bagian": [
+      [
+        "Ziyaretinde neler kaydedilir",
+        [
+          "Bu site GitHub Pages'te barındırılıyor ve GitHub güvenlik için ziyaretçilerin IP adreslerini kaydeder. Yazı tipleri ve betikler üçüncü taraflardan değil, sitenin kendisinden yüklenir."
+        ]
+      ],
+      [
+        "Bağışlar",
+        [
+          "Destek düğmesi bir SociaBuzz sayfası açar. Ödemeyi SociaBuzz kendi gizlilik politikasına göre işler."
+        ]
+      ],
+      [
+        "E-posta",
+        [
+          "E-posta gönderirsen adresin ve mesajın yalnızca sana cevap vermek için kullanılır."
+        ]
+      ]
+    ],
+    "aplikasi": "Uygulama politikaları",
+    "kontak_isi": "Gizlilikle ilgili sorularını şu adrese gönderebilirsin:"
+  }
+}

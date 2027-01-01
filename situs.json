@@ -6,7 +6,13 @@
   "utama": "en",
   "bahasa": [
     "en",
-    "id"
+    "id",
+    "es",
+    "pt",
+    "ru",
+    "tr",
+    "vi",
+    "hi"
   ],
   "diperbarui": "2027-01-01",
   "github": "https://github.com/mashirolabs",

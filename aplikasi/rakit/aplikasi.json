@@ -24,6 +24,42 @@
         "Installs APK, APKS, XAPK, and APKM files, including ones packed in a ZIP, RAR, or 7Z.",
         "Finds and installs game data (OBB) stored separately from its APK.",
         "Shows the app version right in the file list."
+      ],
+      "pt": [
+        "Primeira versão pública do Rakit.",
+        "Instala arquivos APK, APKS, XAPK e APKM, inclusive dentro de ZIP, RAR ou 7Z.",
+        "Acha e instala dados de jogo (OBB) guardados fora do APK.",
+        "Mostra a versão do app direto na lista de arquivos."
+      ],
+      "es": [
+        "Primera versión pública de Rakit.",
+        "Instala archivos APK, APKS, XAPK y APKM, incluso dentro de ZIP, RAR o 7Z.",
+        "Encuentra e instala datos de juego (OBB) guardados aparte de su APK.",
+        "Muestra la versión de la app en la lista de archivos."
+      ],
+      "ru": [
+        "Первый публичный выпуск Rakit.",
+        "Устанавливает APK, APKS, XAPK и APKM, в том числе внутри ZIP, RAR или 7Z.",
+        "Находит и устанавливает данные игры (OBB), лежащие отдельно от APK.",
+        "Показывает версию приложения прямо в списке файлов."
+      ],
+      "tr": [
+        "Rakit'in ilk herkese açık sürümü.",
+        "ZIP, RAR ya da 7Z içindekiler dahil APK, APKS, XAPK ve APKM dosyalarını yükler.",
+        "APK'dan ayrı duran oyun verisini (OBB) bulup yükler.",
+        "Uygulama sürümünü doğrudan dosya listesinde gösterir."
+      ],
+      "vi": [
+        "Bản phát hành công khai đầu tiên của Rakit.",
+        "Cài file APK, APKS, XAPK và APKM, kể cả khi gói trong ZIP, RAR hoặc 7Z.",
+        "Tìm và cài dữ liệu game (OBB) nằm tách khỏi APK.",
+        "Hiện phiên bản ứng dụng ngay trong danh sách file."
+      ],
+      "hi": [
+        "Rakit की पहली सार्वजनिक रिलीज़।",
+        "APK, APKS, XAPK और APKM फ़ाइलें इंस्टॉल करता है, ZIP, RAR या 7Z के अंदर वाली भी।",
+        "APK से अलग रखा गेम डेटा (OBB) ढूँढकर इंस्टॉल करता है।",
+        "ऐप का वर्शन सीधे फ़ाइल सूची में दिखाता है।"
       ]
     }
   },
