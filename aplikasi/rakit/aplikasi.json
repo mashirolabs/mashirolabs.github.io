@@ -23,95 +23,67 @@
     "x86_64"
   ],
   "rilis": {
-    "versi": "0.2.6",
+    "versi": "0.2.7",
     "tanggal": "2027-01-01",
-    "ukuran_mb": 11.0,
-    "sha256": "f74e576faa848e36a8bc77e5fe24f70435945d8c42dade3094891484b687fec2",
-    "unduh": "https://mashirolabs.github.io/unduh/Rakit-0.2.6.apk",
+    "ukuran_mb": 11.3,
+    "sha256": "14802257d84f9205583d7813717bf83fd687b8895a79fab99959ea90f05261ef",
+    "unduh": "https://mashirolabs.github.io/unduh/Rakit-0.2.7.apk",
     "catatan": {
       "id": [
-        "Rilis publik pertama Rakit.",
-        "Memasang APK, APKS, XAPK, dan APKM, termasuk yang dibungkus ZIP, RAR, atau 7Z.",
-        "Data game (OBB) yang disimpan terpisah dari APK-nya ikut ditemukan dan dipasang.",
-        "Versi aplikasi tampil langsung di daftar berkas."
+        "Rakit sekarang tersedia juga dalam 12 bahasa baru, termasuk Spanyol, Portugis (Brasil), Arab, Cina, Jepang, dan Korea.",
+        "Diperbaiki: baris Project Treble di laman Perangkat menampilkan daftar format."
       ],
       "en": [
-        "The first public release of Rakit.",
-        "Installs APK, APKS, XAPK, and APKM files, including ones packed in a ZIP, RAR, or 7Z.",
-        "Finds and installs game data (OBB) stored separately from its APK.",
-        "Shows the app version right in the file list."
-      ],
-      "pt": [
-        "Primeira versão pública do Rakit.",
-        "Instala arquivos APK, APKS, XAPK e APKM, inclusive dentro de ZIP, RAR ou 7Z.",
-        "Acha e instala dados de jogo (OBB) guardados fora do APK.",
-        "Mostra a versão do app direto na lista de arquivos."
+        "Rakit now speaks 12 more languages, including Spanish, Portuguese (Brazil), Arabic, Chinese, Japanese, and Korean.",
+        "Fixed: the Project Treble row on the Device page showed a list of file formats."
       ],
       "es": [
-        "Primera versión pública de Rakit.",
-        "Instala archivos APK, APKS, XAPK y APKM, incluso dentro de ZIP, RAR o 7Z.",
-        "Encuentra e instala datos de juego (OBB) guardados aparte de su APK.",
-        "Muestra la versión de la app en la lista de archivos."
+        "Rakit ahora habla 12 idiomas más, como español, portugués (Brasil), árabe, chino, japonés y coreano.",
+        "Corregido: la fila Project Treble de la página del equipo mostraba una lista de formatos."
+      ],
+      "pt": [
+        "O Rakit agora fala mais 12 idiomas, como espanhol, português (Brasil), árabe, chinês, japonês e coreano.",
+        "Corrigido: a linha Project Treble na página do aparelho mostrava uma lista de formatos."
       ],
       "ru": [
-        "Первый публичный выпуск Rakit.",
-        "Устанавливает APK, APKS, XAPK и APKM, в том числе внутри ZIP, RAR или 7Z.",
-        "Находит и устанавливает данные игры (OBB), лежащие отдельно от APK.",
-        "Показывает версию приложения прямо в списке файлов."
+        "Rakit получил ещё 12 языков, среди них испанский, португальский (Бразилия), арабский, китайский, японский и корейский.",
+        "Исправлено: в строке Project Treble на странице устройства показывался список форматов."
       ],
       "tr": [
-        "Rakit'in ilk herkese açık sürümü.",
-        "ZIP, RAR ya da 7Z içindekiler dahil APK, APKS, XAPK ve APKM dosyalarını yükler.",
-        "APK'dan ayrı duran oyun verisini (OBB) bulup yükler.",
-        "Uygulama sürümünü doğrudan dosya listesinde gösterir."
+        "Rakit artık İspanyolca, Portekizce (Brezilya), Arapça, Çince, Japonca ve Korece dahil 12 yeni dilde kullanılabiliyor.",
+        "Düzeltildi: Cihaz sayfasındaki Project Treble satırı dosya biçimlerinin listesini gösteriyordu."
       ],
       "vi": [
-        "Bản phát hành công khai đầu tiên của Rakit.",
-        "Cài file APK, APKS, XAPK và APKM, kể cả khi gói trong ZIP, RAR hoặc 7Z.",
-        "Tìm và cài dữ liệu game (OBB) nằm tách khỏi APK.",
-        "Hiện phiên bản ứng dụng ngay trong danh sách file."
+        "Rakit nay có thêm 12 ngôn ngữ, gồm tiếng Tây Ban Nha, tiếng Bồ Đào Nha (Brazil), tiếng Ả Rập, tiếng Trung, tiếng Nhật và tiếng Hàn.",
+        "Đã sửa: dòng Project Treble ở trang Thiết bị hiển thị danh sách định dạng."
       ],
       "hi": [
-        "Rakit की पहली सार्वजनिक रिलीज़।",
-        "APK, APKS, XAPK और APKM फ़ाइलें इंस्टॉल करता है, ZIP, RAR या 7Z के अंदर वाली भी।",
-        "APK से अलग रखा गेम डेटा (OBB) ढूँढकर इंस्टॉल करता है।",
-        "ऐप का वर्शन सीधे फ़ाइल सूची में दिखाता है।"
+        "Rakit अब 12 नई भाषाओं में है, जिनमें स्पैनिश, पुर्तगाली (ब्राज़ील), अरबी, चीनी, जापानी और कोरियाई शामिल हैं।",
+        "ठीक किया गया: डिवाइस पेज की Project Treble पंक्ति में फ़ाइल फ़ॉर्मेट की सूची दिखती थी।"
       ],
       "ar": [
-        "أول إصدار عام من Rakit.",
-        "يثبّت ملفات APK وAPKS وXAPK وAPKM، بما فيها المحزومة داخل ZIP أو RAR أو 7Z.",
-        "يعثر على بيانات اللعبة (OBB) المنفصلة عن ملف APK ويثبّتها.",
-        "يعرض إصدار التطبيق مباشرة في قائمة الملفات."
+        "صار Rakit متاحًا بـ12 لغة جديدة، منها الإسبانية والبرتغالية (البرازيل) والعربية والصينية واليابانية والكورية.",
+        "إصلاح: كان سطر Project Treble في صفحة الجهاز يعرض قائمة صيغ الملفات."
       ],
       "th": [
-        "Rakit เวอร์ชันสาธารณะแรก",
-        "ติดตั้งไฟล์ APK, APKS, XAPK และ APKM รวมถึงที่อยู่ใน ZIP, RAR หรือ 7Z",
-        "ค้นหาและติดตั้งข้อมูลเกม (OBB) ที่แยกจาก APK",
-        "แสดงเวอร์ชันแอปในรายการไฟล์ทันที"
+        "Rakit มีเพิ่มอีก 12 ภาษา รวมถึงสเปน โปรตุเกส (บราซิล) อาหรับ จีน ญี่ปุ่น และเกาหลี",
+        "แก้ไข: แถว Project Treble ในหน้าอุปกรณ์เคยแสดงรายการรูปแบบไฟล์"
       ],
       "fr": [
-        "La première version publique de Rakit.",
-        "Installe les fichiers APK, APKS, XAPK et APKM, y compris dans un ZIP, RAR ou 7Z.",
-        "Trouve et installe les données de jeu (OBB) séparées de leur APK.",
-        "Affiche la version de l’appli directement dans la liste des fichiers."
+        "Rakit parle 12 langues de plus, dont l’espagnol, le portugais (Brésil), l’arabe, le chinois, le japonais et le coréen.",
+        "Corrigé : la ligne Project Treble de la page Appareil affichait une liste de formats."
       ],
       "ja": [
-        "Rakit最初の公開版です。",
-        "APK、APKS、XAPK、APKMをインストール。ZIP、RAR、7Zに入ったものにも対応。",
-        "APKと別になったゲームデータ（OBB）を検出してインストール。",
-        "ファイル一覧にアプリのバージョンを表示。"
+        "Rakitが12の言語に新しく対応しました。スペイン語、ポルトガル語（ブラジル）、アラビア語、中国語、日本語、韓国語などです。",
+        "修正：端末ページのProject Treble欄にファイル形式の一覧が表示されていました。"
       ],
       "zh": [
-        "Rakit 首个公开版本。",
-        "安装 APK、APKS、XAPK 和 APKM 文件，包括打包在 ZIP、RAR 或 7Z 中的文件。",
-        "查找并安装与 APK 分开存放的游戏数据（OBB）。",
-        "在文件列表中直接显示应用版本。"
+        "Rakit 新增 12 种语言，包括西班牙语、葡萄牙语（巴西）、阿拉伯语、中文、日语和韩语。",
+        "修复：设备页面的 Project Treble 一行曾显示文件格式列表。"
       ],
       "ko": [
-        "Rakit의 첫 공개 버전이에요.",
-        "APK, APKS, XAPK, APKM 파일을 설치해요. ZIP, RAR, 7Z 안에 든 것도 돼요.",
-        "APK와 따로 저장된 게임 데이터(OBB)를 찾아 설치해요.",
-        "파일 목록에 앱 버전을 바로 보여줘요."
+        "Rakit이 스페인어, 포르투갈어(브라질), 아랍어, 중국어, 일본어, 한국어 등 12개 언어를 새로 지원해요.",
+        "수정: 기기 페이지의 Project Treble 항목에 파일 형식 목록이 표시되던 문제."
       ]
     }
   },
