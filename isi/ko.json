@@ -1,0 +1,111 @@
+{
+  "kode": "ko",
+  "nama": "한국어",
+  "og": "ko_KR",
+  "arah": "ltr",
+  "awalan": "ko/",
+  "umum": {
+    "lewati": "본문으로 건너뛰기",
+    "menu_aplikasi": "앱",
+    "menu_panduan": "가이드",
+    "bahasa": "언어",
+    "tawaran": "이 사이트는 한국어로도 볼 수 있어요",
+    "unduh": "APK 다운로드",
+    "uptodown": "Uptodown에서 다운로드",
+    "segera": "출시 예정",
+    "segera_isi": "Rakit은 아직 테스트 중이에요. 첫 버전이 나오면 여기에 다운로드 버튼이 나타납니다.",
+    "dukung": "SociaBuzz에서 후원하기",
+    "kaki": "광고 없는 무료 Android 앱.",
+    "privasi": "개인정보처리방침",
+    "kontak": "문의",
+    "salah": "페이지를 찾을 수 없어요",
+    "salah_isi": "주소에 오타가 있거나 페이지가 이동했을 수 있어요.",
+    "ke_beranda": "홈페이지로 가기",
+    "menu_beranda": "홈",
+    "jejak": "탐색 경로",
+    "semua_aplikasi": "모든 앱",
+    "kaki_aplikasi": "앱",
+    "kaki_bantuan": "도움말",
+    "kaki_tentang": "MasHIRO Labs",
+    "kirim_email": "이메일 보내기",
+    "privasi_situs": "사이트 개인정보",
+    "merek_dagang": "Android는 Google LLC의 상표입니다.",
+    "hak": "모든 권리 보유.",
+    "android_ke_atas": "Android {android} 이상",
+    "lihat_aplikasi": "{nama} 보기"
+  },
+  "beranda": {
+    "judul_tab": "MasHIRO Labs: 광고 없는 무료 Android 앱",
+    "deskripsi": "MasHIRO Labs는 광고도 인앱 결제도 없는 무료 Android 앱을 만듭니다. XAPK, APKM, APKS 설치 도구 Rakit부터 만나보세요.",
+    "judul": "광고 없는 무료 Android 앱",
+    "pembuka": "MasHIRO Labs는 한 가지 문제를 끝까지 해결하는 작은 도구를 만듭니다. 모든 기능은 누구에게나 열려 있어요.",
+    "lihat": "Rakit 소개",
+    "gambar": "MasHIRO Labs 앱 아이콘이 놓인 흰색 타일 선반",
+    "app_judul": "Rakit은 일반 APK가 아닌 앱 파일도 설치해요",
+    "app_isi": "XAPK, APKM, APKS 파일을 열어 휴대전화에 맞는 부분을 설치하세요. 실패하면 이유와 다음 할 일을 알려줘요.",
+    "app_tombol": "Rakit 보기",
+    "janji_judul": "우리 모든 앱에 해당하는 것",
+    "janji": [
+      [
+        "ban",
+        "No ads",
+        "No ads, subscriptions, or in-app purchases."
+      ],
+      [
+        "eye-off",
+        "추적기 없음",
+        "분석 도구 없음. 우리 앱은 데이터를 수집하지 않아요."
+      ],
+      [
+        "lock-open",
+        "잠긴 기능 없음",
+        "후원한다고 풀리는 기능은 없어요. 이미 모두 열려 있으니까요."
+      ]
+    ],
+    "dukung_judul": "도움이 되었나요? 후원할 수 있어요",
+    "dukung_isi": "후원은 앱 개발을 이어가는 데 도움이 돼요. 후원 여부와 상관없이 모든 기능을 누구나 쓸 수 있어요.",
+    "lihat_semua": "모든 앱 보기",
+    "lain_judul": "다른 앱",
+    "panduan_judul": "빠른 가이드",
+    "panduan_isi": "자주 겪는 문제의 단계별 해결 방법."
+  },
+  "slug": {
+    "katalog": "apps",
+    "privasi_situs": "privacy"
+  },
+  "katalog": {
+    "judul_tab": "광고 없는 무료 Android 앱 | MasHIRO Labs",
+    "deskripsi": "MasHIRO Labs의 Android 앱을 둘러보세요. 모두 무료이며 광고와 인앱 결제가 없어요.",
+    "judul": "모든 앱",
+    "pembuka": "앱마다 세부정보, 권한, 설치 방법이 담긴 페이지가 있어요.",
+    "catatan": "새 앱은 이 페이지에 추가돼요."
+  },
+  "privasi_situs": {
+    "judul_tab": "MasHIRO Labs 웹사이트 개인정보처리방침",
+    "deskripsi": "MasHIRO Labs 웹사이트는 쿠키와 분석 도구를 쓰지 않아요. 호스팅, 후원, 이메일, 앱별 방침을 확인하세요.",
+    "judul": "이 사이트의 개인정보",
+    "pembuka": "이 사이트는 쿠키, 분석 도구, 광고를 쓰지 않아요.",
+    "bagian": [
+      [
+        "방문 시 기록되는 것",
+        [
+          "이 사이트는 GitHub Pages에서 호스팅되며, GitHub은 보안을 위해 방문자의 IP 주소를 기록해요. 글꼴과 스크립트는 제3자가 아닌 이 사이트에서 불러와요."
+        ]
+      ],
+      [
+        "후원",
+        [
+          "후원 버튼은 SociaBuzz 페이지를 열어요. 결제는 SociaBuzz가 자체 개인정보처리방침에 따라 처리해요."
+        ]
+      ],
+      [
+        "이메일",
+        [
+          "이메일을 보내면 주소와 내용은 답장에만 사용해요."
+        ]
+      ]
+    ],
+    "aplikasi": "앱별 방침",
+    "kontak_isi": "개인정보 관련 질문은 이 주소로 보내 주세요:"
+  }
+}

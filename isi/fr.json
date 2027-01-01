@@ -1,0 +1,111 @@
+{
+  "kode": "fr",
+  "nama": "Français",
+  "og": "fr_FR",
+  "arah": "ltr",
+  "awalan": "fr/",
+  "umum": {
+    "lewati": "Aller au contenu",
+    "menu_aplikasi": "Applis",
+    "menu_panduan": "Guides",
+    "bahasa": "Langue",
+    "tawaran": "Ce site existe aussi en français",
+    "unduh": "Télécharger l’APK",
+    "uptodown": "Télécharger sur Uptodown",
+    "segera": "Bientôt disponible",
+    "segera_isi": "Rakit est encore en cours de test. Le bouton de téléchargement apparaîtra ici dès la sortie de la première version.",
+    "dukung": "Soutenez-nous sur SociaBuzz",
+    "kaki": "Des applis Android gratuites et sans publicité.",
+    "privasi": "Politique de confidentialité",
+    "kontak": "Contact",
+    "salah": "Page introuvable",
+    "salah_isi": "L’adresse contient peut-être une faute, ou la page a été déplacée.",
+    "ke_beranda": "Aller à l’accueil",
+    "menu_beranda": "Accueil",
+    "jejak": "Fil d’Ariane",
+    "semua_aplikasi": "Toutes les applis",
+    "kaki_aplikasi": "Applis",
+    "kaki_bantuan": "Aide",
+    "kaki_tentang": "MasHIRO Labs",
+    "kirim_email": "Envoyer un e-mail",
+    "privasi_situs": "Confidentialité du site",
+    "merek_dagang": "Android est une marque de Google LLC.",
+    "hak": "Tous droits réservés.",
+    "android_ke_atas": "Android {android} et versions ultérieures",
+    "lihat_aplikasi": "Voir {nama}"
+  },
+  "beranda": {
+    "judul_tab": "MasHIRO Labs : des applis Android gratuites et sans publicité",
+    "deskripsi": "MasHIRO Labs crée des applis Android gratuites, sans publicité ni achats intégrés. Commencez par Rakit, un installateur de fichiers XAPK, APKM et APKS.",
+    "judul": "Des applis Android gratuites et sans publicité",
+    "pembuka": "MasHIRO Labs crée de petits outils qui règlent un problème jusqu’au bout. Toutes les fonctions sont ouvertes à tous.",
+    "lihat": "Découvrez Rakit",
+    "gambar": "Une étagère de tuiles blanches avec les icônes des applis MasHIRO Labs",
+    "app_judul": "Rakit installe les fichiers d’applis qui ne sont pas des APK ordinaires",
+    "app_isi": "Ouvrez un fichier XAPK, APKM ou APKS et installez les parties adaptées à votre téléphone. En cas d’échec, Rakit vous dit pourquoi et quoi faire.",
+    "app_tombol": "Voir Rakit",
+    "janji_judul": "Vrai pour chacune de nos applis",
+    "janji": [
+      [
+        "ban",
+        "No ads",
+        "No ads, subscriptions, or in-app purchases."
+      ],
+      [
+        "eye-off",
+        "Aucun traqueur",
+        "Aucune mesure d’audience. Nos applis ne collectent pas vos données."
+      ],
+      [
+        "lock-open",
+        "Aucune fonction verrouillée",
+        "Un don ne débloque rien, car tout est déjà débloqué."
+      ]
+    ],
+    "dukung_judul": "Ça vous a servi ? Vous pouvez nous soutenir",
+    "dukung_isi": "Les dons permettent de continuer à développer ces applis. Toutes les fonctions restent ouvertes à tous, que vous donniez ou non.",
+    "lihat_semua": "Voir toutes les applis",
+    "lain_judul": "Autres applis",
+    "panduan_judul": "Guides rapides",
+    "panduan_isi": "Des réponses pas à pas aux problèmes courants."
+  },
+  "slug": {
+    "katalog": "applications",
+    "privasi_situs": "confidentialite"
+  },
+  "katalog": {
+    "judul_tab": "Applis Android gratuites et sans publicité | MasHIRO Labs",
+    "deskripsi": "Parcourez les applis Android de MasHIRO Labs. Toutes gratuites, sans publicité ni achats intégrés.",
+    "judul": "Toutes les applis",
+    "pembuka": "Chaque appli a sa page avec les détails, les autorisations et la façon de l’installer.",
+    "catatan": "Les nouvelles applis apparaîtront sur cette page."
+  },
+  "privasi_situs": {
+    "judul_tab": "Politique de confidentialité du site MasHIRO Labs",
+    "deskripsi": "Le site MasHIRO Labs n’utilise ni cookies ni mesure d’audience. Hébergement, dons, e-mail et politique de confidentialité de chaque appli.",
+    "judul": "Confidentialité sur ce site",
+    "pembuka": "Ce site n’utilise ni cookies, ni mesure d’audience, ni publicité.",
+    "bagian": [
+      [
+        "Ce qui est enregistré lors de votre visite",
+        [
+          "Ce site est hébergé sur GitHub Pages, et GitHub enregistre l’adresse IP des visiteurs pour des raisons de sécurité. Les polices et scripts sont chargés depuis ce site, pas depuis des tiers."
+        ]
+      ],
+      [
+        "Dons",
+        [
+          "Le bouton de soutien ouvre une page SociaBuzz. SociaBuzz gère le paiement selon sa propre politique de confidentialité."
+        ]
+      ],
+      [
+        "E-mail",
+        [
+          "Si vous envoyez un e-mail, votre adresse et votre message servent uniquement à vous répondre."
+        ]
+      ]
+    ],
+    "aplikasi": "Politique de chaque appli",
+    "kontak_isi": "Vous pouvez envoyer vos questions sur la confidentialité à cette adresse :"
+  }
+}

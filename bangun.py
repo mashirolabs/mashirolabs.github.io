@@ -52,7 +52,8 @@ def e(t): return html.escape(str(t), quote=True)
 
 def ikon(nama):
     s = re.sub(r"<!--.*?-->|\s+class=\"[^\"]*\"", "", (AKAR / f"ikon/{nama}.svg").read_text("utf-8"), flags=re.S)
-    return re.sub(r"\s+", " ", s).strip().replace("<svg", '<svg class="i" aria-hidden="true"', 1)
+    kelas = "i arah" if nama in ("arrow-right", "chevron-right") else "i"  # ikon berarah dicerminkan di bahasa kanan ke kiri
+    return re.sub(r"\s+", " ", s).strip().replace("<svg", f'<svg class="{kelas}" aria-hidden="true"', 1)
 
 BULAN = {"id": "Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember".split(),
          "en": "January February March April May June July August September October November December".split(),
@@ -60,8 +61,13 @@ BULAN = {"id": "Januari Februari Maret April Mei Juni Juli Agustus September Okt
          "pt": "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split(),
          "ru": "января февраля марта апреля мая июня июля августа сентября октября ноября декабря".split(),
          "tr": "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split(),
+         "ar": "يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر".split(),
+         "th": "มกราคม กุมภาพันธ์ มีนาคม เมษายน พฤษภาคม มิถุนายน กรกฎาคม สิงหาคม กันยายน ตุลาคม พฤศจิกายน ธันวาคม".split(),
+         "fr": "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
+         "ko": [f"{n}월" for n in range(1, 13)],
          "hi": "जनवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर अक्तूबर नवंबर दिसंबर".split()}
-POLA_TANGGAL = {"en": "{b} {h}, {t}", "es": "{h} de {b} de {t}", "pt": "{h} de {b} de {t}", "ru": "{h} {b} {t} г.", "vi": "{h} tháng {m}, {t}"}
+POLA_TANGGAL = {"en": "{b} {h}, {t}", "es": "{h} de {b} de {t}", "pt": "{h} de {b} de {t}", "ru": "{h} {b} {t} г.", "vi": "{h} tháng {m}, {t}",
+                "ja": "{t}年{m}月{h}日", "zh": "{t}年{m}月{h}日", "ko": "{t}년 {b} {h}일"}
 def tanggal(iso, b):
     t, m, h = map(int, iso.split("-"))
     return POLA_TANGGAL.get(b, "{h} {b} {t}").format(h=h, m=m, t=t, b=BULAN[b][m-1] if b in BULAN else m)
@@ -116,7 +122,7 @@ class Laman:
     def jejak(s, *naik):
         li = "".join(f'<li><a href="{s.ke(h)}">{e(n)}</a>{ikon("chevron-right")}</li>' for h, n in naik)
         return f'<nav class="jejak" aria-label="{e(s.u["jejak"])}"><ol>{li}<li aria-current="page">{e(s.a["teks"][s.b]["nama"] if s.jenis == "laman" else s.u["menu_panduan"] if s.jenis == "panduan" else s.u["privasi"])}</li></ol></nav>'
-    def angka(s, n): return str(n) if s.b in ("en", "es", "hi") else str(n).replace(".", ",")
+    def angka(s, n): return str(n) if s.b in ("en", "es", "hi", "ar", "th", "ja", "zh", "ko") else str(n).replace(".", ",")
     def dukung(s): return f'<a class="tombol" href="{SITUS["dukungan"]}">{ikon("hand-heart")}{e(s.u["dukung"])}</a>'
     def tombol_unduh(s):
         r = s.a["rilis"]
@@ -253,7 +259,7 @@ class Laman:
     def panduan(s):
         x = s.x
         baris = lambda k: "".join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in x[k])
-        komputer = f'<section class="pita lembut"><div class="isi sempit"><h2>{e(x["komputer_judul"])}</h2><p>{e(x["komputer"])}</p><pre><code>adb install-multiple base.apk split_config.arm64_v8a.apk split_config.xxhdpi.apk</code></pre></div></section>' if "komputer" in x else ""
+        komputer = f'<section class="pita lembut"><div class="isi sempit"><h2>{e(x["komputer_judul"])}</h2><p>{e(x["komputer"])}</p><pre dir="ltr"><code>adb install-multiple base.apk split_config.arm64_v8a.apk split_config.xxhdpi.apk</code></pre></div></section>' if "komputer" in x else ""
         return f'''<article><section class="pita muka ringkas"><div class="isi sempit">{s.jejak(("katalog", s.u["menu_aplikasi"]), (s.app, s.a["teks"][s.b]["nama"]))}<h1>{e(x["judul"])}</h1><p class="besar">{e(x["pembuka"])}</p></div></section>
 <section class="pita"><div class="isi sempit"><h2>{e(x["langkah_judul"])}</h2><ol class="langkah">{"".join(f"<li><h3>{e(a)}</h3><p>{e(b)}</p></li>" for a, b in x["langkah"])}</ol><a class="tombol" href="{s.ke(s.app)}">{e(x["tombol"])}{ikon("arrow-right")}</a></div></section>
 <section class="pita lembut"><div class="isi sempit"><h2>{e(x["isi_judul"])}</h2><dl class="izin">{baris("isi")}</dl></div></section>
@@ -279,7 +285,7 @@ def pratinjau():
             x = re.sub(r'<a class="tawaran".*?</a>|<script>.*?</script>', "", x, flags=re.S)
             semua += f'<div class="l-{h.split("/")[-1]}" data-laman="{b}-{h.replace("/", "-")}" lang="{b}" hidden>{x}</div>'
     tulis("index.html", f"""<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Pratinjau situs MasHIRO Labs</title>
-<meta name="claude:search" content="Pratinjau situs unduhan MasHIRO Labs: beranda, laman aplikasi Rakit (pemasang XAPK, APKM, APKS), panduan memasang XAPK, dan kebijakan privasi, dalam delapan bahasa.">
+<meta name="claude:search" content="Pratinjau situs unduhan MasHIRO Labs: beranda, laman aplikasi Rakit (pemasang XAPK, APKM, APKS), panduan memasang XAPK, dan kebijakan privasi, dalam empat belas bahasa.">
 <meta name="viewport" content="width=device-width,initial-scale=1"><style>{css}</style></head><body>{semua}
 <script>{{const d=[...document.querySelectorAll('[data-laman]')],t=()=>{{const n=location.hash.slice(1),k=d.find(x=>x.dataset.laman===n)||d.find(x=>x.dataset.laman==='id-beranda');d.forEach(x=>x.hidden=x!==k);document.documentElement.lang=k.lang;scrollTo(0,0)}};
 addEventListener('hashchange',t);t();document.addEventListener('click',e=>{{const a=e.target.closest('.jangkar a');if(a){{e.preventDefault();a.closest('[data-laman]').querySelector('#'+a.hash.slice(1)).scrollIntoView()}}}})}}</script></body></html>""")

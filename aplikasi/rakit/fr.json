@@ -1,0 +1,398 @@
+{
+  "nama": "Rakit",
+  "slug": {
+    "panduan": "comment-installer-xapk",
+    "privasi": "politique-de-confidentialite"
+  },
+  "laman": {
+    "judul_tab": "Rakit : installateur XAPK, APKM et APK fractionnés pour Android",
+    "deskripsi": "Installateur gratuit de XAPK et d’APK fractionnés pour Android {android}+. Installez XAPK, APKM et APKS, comprenez les échecs, exportez vos applis.",
+    "judul": "Rakit: XAPK & Split Installer",
+    "pembuka": "Installez des fichiers XAPK, APKM et APKS sur Android, et exportez les applis que vous avez déjà.",
+    "lencana": [
+      "Gratuit",
+      "Sans publicité",
+      "Android {android} et versions ultérieures"
+    ],
+    "layar_judul": "Un aperçu de l’intérieur",
+    "layar_catatan": "Les noms d’applis et de fichiers sur ces images sont de simples exemples.",
+    "layar": [
+      [
+        "beranda",
+        "Trouve automatiquement les fichiers d’applis de votre téléphone",
+        "L’accueil de Rakit avec l’architecture du téléphone, l’espace libre et la liste des fichiers d’applis trouvés"
+      ],
+      [
+        "rincian",
+        "Voyez le contenu d’un fichier avant de l’installer",
+        "Détails d’un fichier XAPK dans Rakit, avec son identité et sa compatibilité avec le téléphone"
+      ],
+      [
+        "gagal",
+        "Les échecs d’installation sont expliqués, avec la solution",
+        "Une fenêtre de Rakit expliquant que l’appli nécessite une version d’Android plus récente"
+      ],
+      [
+        "ekspor",
+        "Exportez les applis installées",
+        "L’onglet Exporter de Rakit avec la liste des applis installées"
+      ],
+      [
+        "perangkat",
+        "Les infos de votre téléphone sur une page",
+        "La page Appareil de Rakit avec résumé, processeur et mémoire"
+      ]
+    ],
+    "tentang_judul": "Pourquoi le fichier ne s’installe-t-il pas ?",
+    "tentang": [
+      "Beaucoup d’applis sont aujourd’hui en plusieurs parties : un APK de base, plus des parties pour certains processeurs, écrans et langues. Elles sont regroupées dans un fichier XAPK, APKM ou APKS, qu’Android ne peut pas ouvrir directement.",
+      "Rakit lit le fichier, choisit les parties adaptées à votre téléphone et les confie à Android pour l’installation. Android demande toujours votre accord."
+    ],
+    "fitur_judul": "Ce que Rakit sait faire",
+    "fitur": [
+      [
+        "scan-search",
+        "Trouve les fichiers automatiquement",
+        "Rakit cherche les fichiers d’applis dans votre stockage et sur la carte SD. Il les reconnaît à leur contenu : les fichiers renommés sont bien lus."
+      ],
+      [
+        "list-checks",
+        "Vérifie avant d’installer",
+        "Version d’Android, processeur, espace libre, signature et intégrité du fichier sont vérifiés d’abord."
+      ],
+      [
+        "package-plus",
+        "Installe les bonnes parties",
+        "Les parties sont choisies automatiquement. Si vous savez ce que vous faites, vous pouvez modifier la sélection."
+      ],
+      [
+        "package-open",
+        "Ouvre les archives",
+        "Ouvrez les fichiers ZIP, RAR et 7Z qui contiennent des applis, même protégés par mot de passe."
+      ],
+      [
+        "folder-output",
+        "Exporte les applis",
+        "Enregistrez une appli installée en APK ou APKS, comme sauvegarde ou pour la transférer sur un autre téléphone."
+      ],
+      [
+        "shield-check",
+        "Signale les indices suspects",
+        "Rakit signale les autorisations sensibles et les signatures inhabituelles. Cette vérification ne remplace pas un antivirus."
+      ]
+    ],
+    "gagal_judul": "Installation échouée ? Découvrez pourquoi",
+    "gagal_isi": "Android dit souvent seulement « Appli non installée ». Rakit nomme la cause et ce que vous pouvez faire.",
+    "gagal_kepala": [
+      "Cause",
+      "Que faire ensuite"
+    ],
+    "gagal": [
+      [
+        "Mauvais type de processeur",
+        "Trouvez la variante pour le processeur de votre téléphone. Vous pouvez copier le nom de l’architecture."
+      ],
+      [
+        "Votre Android est trop ancien",
+        "Mettez Android à jour si possible, ou cherchez une version plus ancienne de l’appli."
+      ],
+      [
+        "Cette appli est trop ancienne",
+        "Cherchez une version plus récente de l’appli."
+      ],
+      [
+        "Conflit avec l’appli installée",
+        "Exportez d’abord l’appli installée en sauvegarde, puis désinstallez-la et réinstallez. Ses données seront perdues."
+      ],
+      [
+        "Le fichier est incomplet",
+        "Téléchargez à nouveau le paquet complet."
+      ],
+      [
+        "Espace insuffisant",
+        "Supprimez des fichiers ou applis inutilisés, puis réessayez."
+      ],
+      [
+        "Le fichier est abîmé",
+        "Téléchargez à nouveau le fichier, de préférence depuis une autre source."
+      ]
+    ],
+    "format_judul": "Formats pris en charge",
+    "format_kepala": [
+      "Format",
+      "Ce que c’est",
+      "Dans Rakit"
+    ],
+    "format_ya": "Installable",
+    "format_tidak": "Reconnu seulement",
+    "format": [
+      [
+        "APK",
+        "Une appli complète",
+        true
+      ],
+      [
+        "APKS",
+        "Une appli divisée en parties",
+        true
+      ],
+      [
+        "XAPK",
+        "Comme APKS, parfois avec des données de jeu (OBB)",
+        true
+      ],
+      [
+        "APKM",
+        "Un paquet d’APKMirror. Les anciens paquets verrouillés ne s’ouvrent pas",
+        true
+      ],
+      [
+        "ZIP, RAR, 7Z",
+        "Une archive contenant l’un des formats ci-dessus",
+        true
+      ],
+      [
+        "AAB",
+        "Fichier d’envoi du développeur, à convertir d’abord sur un ordinateur",
+        false
+      ],
+      [
+        "DEX, JAR, AAR",
+        "Des morceaux de code, pas des applis",
+        false
+      ]
+    ],
+    "pasang_judul": "Comment installer Rakit",
+    "pasang": [
+      [
+        "Téléchargez l’APK",
+        "Touchez le bouton de téléchargement en haut de cette page."
+      ],
+      [
+        "Autorisez l’installation",
+        "Android demande l’autorisation d’installer des applis depuis votre navigateur ou gestionnaire de fichiers."
+      ],
+      [
+        "Ouvrez Rakit",
+        "Suivez le court tutoriel, ou passez-le."
+      ],
+      [
+        "Choisissez un fichier",
+        "Touchez Installer sur un fichier compatible, puis acceptez quand Android le demande."
+      ]
+    ],
+    "pasang_tautan": "Guide complet pour installer des fichiers XAPK",
+    "izin_judul": "Les autorisations demandées, et pourquoi",
+    "izin_isi": "Rakit n’a pas l’autorisation Internet : l’appli ne peut rien envoyer d’elle-même.",
+    "izin": [
+      [
+        "Installer des applis",
+        "Installe les fichiers que vous choisissez."
+      ],
+      [
+        "Accès à tous les fichiers",
+        "Trouve automatiquement les fichiers d’applis sur Android 11 et plus. Vous pouvez refuser et choisir les fichiers vous-même."
+      ],
+      [
+        "Lire et écrire dans le stockage",
+        "Le même usage, sur Android 10 et moins."
+      ],
+      [
+        "Demander la désinstallation d’applis",
+        "Permet à Rakit de proposer la désinstallation en cas de conflit avec la version installée. Android vous demande toujours confirmation."
+      ],
+      [
+        "Notifications",
+        "Affiche la progression lors de l’installation de gros fichiers."
+      ]
+    ],
+    "rincian_judul": "Détails de l’appli",
+    "rincian": {
+      "versi": "Version",
+      "tanggal": "Date de sortie",
+      "ukuran": "Taille du téléchargement",
+      "android": "Android minimum",
+      "android_nilai": "{android}",
+      "arsitektur": "Architecture",
+      "bahasa": "Langues de l’appli",
+      "bahasa_nilai": "Indonésien, anglais, espagnol, portugais (Brésil), russe, turc, vietnamien, hindi, arabe, thaï, français, japonais, chinois simplifié, coréen",
+      "harga": "Prix",
+      "harga_nilai": "Gratuit, sans publicité ni achats",
+      "pembuat": "Développeur",
+      "paket": "Nom du paquet",
+      "sha": "SHA-256 du fichier APK"
+    },
+    "catatan_judul": "Nouveautés de la version {versi}",
+    "tanya_judul": "Questions fréquentes",
+    "tanya": [
+      [
+        "Qu’est-ce qu’un fichier XAPK ?",
+        "Un XAPK est une archive qui contient une appli Android avec ses éléments en plus, comme des parties pour certains processeurs ou des données de jeu. Comme ce n’est pas un seul APK, Android ne peut pas l’installer directement."
+      ],
+      [
+        "Rakit a-t-il besoin du root ?",
+        "Non. Rakit utilise la méthode d’installation officielle d’Android, et votre accord est toujours demandé."
+      ],
+      [
+        "Puis-je installer des jeux avec des données OBB ?",
+        "Oui, sur de nombreux téléphones. Si le vôtre verrouille le dossier OBB, Rakit enregistre les données dans un autre dossier et explique comment les déplacer."
+      ],
+      [
+        "Les données et connexions sont-elles aussi exportées ?",
+        "Non. L’export contient uniquement l’appli. Android empêche les applis ordinaires de copier les données d’autres applis."
+      ],
+      [
+        "Rakit peut-il garantir qu’un fichier ne pose aucun problème ?",
+        "Non. Rakit signale seulement ce qui semble suspect. Téléchargez toujours des applis depuis des sources fiables."
+      ],
+      [
+        "Rakit propose-t-il des applis à télécharger ?",
+        "Non. Rakit installe seulement les fichiers déjà présents sur votre téléphone."
+      ],
+      [
+        "Pourquoi n’est-il pas encore sur Google Play ?",
+        "Rakit sort d’abord hors de Google Play, le temps d’être stable. La version Play suivra."
+      ]
+    ],
+    "ringkas": "Installez des fichiers XAPK, APKM et APKS, et exportez vos applis installées.",
+    "kategori": "Outils",
+    "fakta": {
+      "kategori": "Catégorie",
+      "status": "Statut",
+      "status_uji": "Encore en test"
+    },
+    "bagian_label": "Sur cette page",
+    "bagian": {
+      "layar": "Captures",
+      "fitur": "Fonctions",
+      "gagal": "Échecs",
+      "format": "Formats",
+      "pasang": "Installation",
+      "izin": "Autorisations",
+      "rincian": "Détails",
+      "tanya": "FAQ"
+    }
+  },
+  "panduan": {
+    "judul_tab": "Installer un XAPK sur Android et corriger les échecs",
+    "deskripsi": "Installez un fichier XAPK sur Android sans root. Découvrez ce qu’il contient et comment corriger une installation ratée, dont « Appli non installée ».",
+    "judul": "Comment installer des fichiers XAPK sur Android",
+    "pembuka": "Impossible d’installer un XAPK en le touchant, car il contient plusieurs fichiers. Il vous faut un installateur comme Rakit, sans root.",
+    "langkah_judul": "Étapes d’installation",
+    "langkah": [
+      [
+        "Installez Rakit",
+        "Ouvrez la page de Rakit, téléchargez l’APK, puis autorisez l’installation quand Android le demande."
+      ],
+      [
+        "Téléchargez le XAPK depuis une source fiable",
+        "Attendez la fin du téléchargement. Un téléchargement interrompu est une cause d’échec fréquente."
+      ],
+      [
+        "Ouvrez le fichier dans Rakit",
+        "Rakit l’affiche sur l’accueil. Vous pouvez aussi choisir Ouvrir avec, puis Rakit, depuis votre gestionnaire de fichiers ou messagerie."
+      ],
+      [
+        "Vérifiez son statut",
+        "Compatible signifie que la version d’Android et le processeur conviennent. Sinon, le bouton devient Pourquoi ?"
+      ],
+      [
+        "Touchez Installer",
+        "Acceptez quand Android le demande, puis ouvrez l’appli."
+      ]
+    ],
+    "isi_judul": "Que contient un fichier XAPK ?",
+    "isi": [
+      [
+        "APK de base",
+        "Le cœur de l’appli. Toujours installé."
+      ],
+      [
+        "Parties processeur",
+        "Code pour arm64-v8a, armeabi-v7a ou x86_64. Votre téléphone n’en a besoin que d’une."
+      ],
+      [
+        "Parties écran et langue",
+        "Images pour une densité d’écran donnée et textes pour chaque langue."
+      ],
+      [
+        "Données OBB",
+        "Grosses données de jeu, comme cartes et sons. Tous les XAPK n’en ont pas."
+      ]
+    ],
+    "masalah_judul": "Si l’installation échoue",
+    "masalah": [
+      [
+        "Vous voyez « Appli non installée »",
+        "En général, il manque des parties, le processeur ne convient pas, ou la même appli signée par un autre développeur est déjà installée. Ouvrez le fichier dans Rakit pour voir la cause."
+      ],
+      [
+        "Le renommer en .apk ne marche pas",
+        "Renommer ne change pas le contenu. Un XAPK reste une archive, Android le refuse toujours."
+      ],
+      [
+        "Un jeu demande un téléchargement en plus",
+        "Les données OBB n’ont peut-être pas été copiées. Rakit les copie si votre téléphone l’autorise, ou vous indique quel dossier déplacer."
+      ],
+      [
+        "Android signale des sources inconnues",
+        "C’est normal pour les applis hors du Play Store. Continuez seulement si vous faites confiance à l’origine du fichier."
+      ]
+    ],
+    "komputer_judul": "Avec un ordinateur, sans appli d’installation",
+    "komputer": "Changez l’extension du fichier en .zip et extrayez-le. Branchez le téléphone avec le débogage USB activé, puis installez l’APK de base avec les parties correspondantes avec cette seule commande :",
+    "tombol": "Voir Rakit"
+  },
+  "privasi": {
+    "judul_tab": "Politique de confidentialité de Rakit",
+    "deskripsi": "Rakit ne collecte ni n’envoie vos données. Ses autorisations, ce qui reste sur votre téléphone et la page de don.",
+    "judul": "Politique de confidentialité de Rakit",
+    "berlaku": "En vigueur le {tanggal}",
+    "pembuka": "Rakit ne collecte pas vos données, ne les stocke sur aucun serveur et ne les envoie nulle part.",
+    "bagian": [
+      [
+        "Données lues par l’appli",
+        [
+          "Rakit lit les fichiers d’applis de votre stockage, la liste des applis installées ayant une icône dans le menu, et des infos du téléphone comme la version d’Android et le processeur. Tout sert à afficher, vérifier, installer et exporter des applis.",
+          "Ces listes restent uniquement sur votre téléphone et ne sont pas incluses dans les sauvegardes cloud. Rakit n’a pas l’autorisation Internet."
+        ]
+      ],
+      [
+        "Publicité et pistage",
+        [
+          "Aucune publicité, mesure d’audience ni rapport de plantage tiers."
+        ]
+      ],
+      [
+        "Autorisations",
+        [
+          "L’accès aux fichiers sert à trouver et lire les fichiers d’applis, et à enregistrer les exports. L’autorisation d’installer n’est utilisée que lorsque vous touchez Installer. Android confirme toujours une demande de désinstallation. Les notifications affichent la progression. Vous pouvez retirer toute autorisation dans les paramètres Android."
+        ]
+      ],
+      [
+        "Partage à votre demande",
+        [
+          "Quand vous touchez Partager, le fichier ou le texte est transmis à l’appli choisie. Sa politique s’applique ensuite."
+        ]
+      ],
+      [
+        "Dons",
+        [
+          "Le bouton de soutien ouvre une page SociaBuzz dans votre navigateur. SociaBuzz gère le paiement selon sa propre politique de confidentialité."
+        ]
+      ],
+      [
+        "Suppression des données",
+        [
+          "Désinstallez Rakit ou effacez ses données dans les paramètres Android. Les fichiers exportés sont conservés."
+        ]
+      ],
+      [
+        "Modifications",
+        [
+          "Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date."
+        ]
+      ]
+    ]
+  }
+}

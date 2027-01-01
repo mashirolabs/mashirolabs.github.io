@@ -1,7 +1,22 @@
 {
   "paket": "com.mashirolabs.rakit",
   "android_min": "7.0",
-  "bahasa": ["id", "en", "es", "pt-BR", "ru", "tr", "vi", "hi"],
+  "bahasa": [
+    "id",
+    "en",
+    "es",
+    "pt-BR",
+    "ru",
+    "tr",
+    "vi",
+    "hi",
+    "ar",
+    "th",
+    "fr",
+    "ja",
+    "zh-Hans",
+    "ko"
+  ],
   "arsitektur": [
     "arm64-v8a",
     "armeabi-v7a",
@@ -61,6 +76,42 @@
         "APK, APKS, XAPK और APKM फ़ाइलें इंस्टॉल करता है, ZIP, RAR या 7Z के अंदर वाली भी।",
         "APK से अलग रखा गेम डेटा (OBB) ढूँढकर इंस्टॉल करता है।",
         "ऐप का वर्शन सीधे फ़ाइल सूची में दिखाता है।"
+      ],
+      "ar": [
+        "أول إصدار عام من Rakit.",
+        "يثبّت ملفات APK وAPKS وXAPK وAPKM، بما فيها المحزومة داخل ZIP أو RAR أو 7Z.",
+        "يعثر على بيانات اللعبة (OBB) المنفصلة عن ملف APK ويثبّتها.",
+        "يعرض إصدار التطبيق مباشرة في قائمة الملفات."
+      ],
+      "th": [
+        "Rakit เวอร์ชันสาธารณะแรก",
+        "ติดตั้งไฟล์ APK, APKS, XAPK และ APKM รวมถึงที่อยู่ใน ZIP, RAR หรือ 7Z",
+        "ค้นหาและติดตั้งข้อมูลเกม (OBB) ที่แยกจาก APK",
+        "แสดงเวอร์ชันแอปในรายการไฟล์ทันที"
+      ],
+      "fr": [
+        "La première version publique de Rakit.",
+        "Installe les fichiers APK, APKS, XAPK et APKM, y compris dans un ZIP, RAR ou 7Z.",
+        "Trouve et installe les données de jeu (OBB) séparées de leur APK.",
+        "Affiche la version de l’appli directement dans la liste des fichiers."
+      ],
+      "ja": [
+        "Rakit最初の公開版です。",
+        "APK、APKS、XAPK、APKMをインストール。ZIP、RAR、7Zに入ったものにも対応。",
+        "APKと別になったゲームデータ（OBB）を検出してインストール。",
+        "ファイル一覧にアプリのバージョンを表示。"
+      ],
+      "zh": [
+        "Rakit 首个公开版本。",
+        "安装 APK、APKS、XAPK 和 APKM 文件，包括打包在 ZIP、RAR 或 7Z 中的文件。",
+        "查找并安装与 APK 分开存放的游戏数据（OBB）。",
+        "在文件列表中直接显示应用版本。"
+      ],
+      "ko": [
+        "Rakit의 첫 공개 버전이에요.",
+        "APK, APKS, XAPK, APKM 파일을 설치해요. ZIP, RAR, 7Z 안에 든 것도 돼요.",
+        "APK와 따로 저장된 게임 데이터(OBB)를 찾아 설치해요.",
+        "파일 목록에 앱 버전을 바로 보여줘요."
       ]
     }
   },

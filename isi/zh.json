@@ -1,0 +1,111 @@
+{
+  "kode": "zh",
+  "nama": "简体中文",
+  "og": "zh_CN",
+  "arah": "ltr",
+  "awalan": "zh/",
+  "umum": {
+    "lewati": "跳到正文",
+    "menu_aplikasi": "应用",
+    "menu_panduan": "指南",
+    "bahasa": "语言",
+    "tawaran": "本网站也有中文版",
+    "unduh": "下载 APK",
+    "uptodown": "从 Uptodown 下载",
+    "segera": "即将推出",
+    "segera_isi": "Rakit 仍在测试中。第一个版本发布后，下载按钮会出现在这里。",
+    "dukung": "在 SociaBuzz 上支持我们",
+    "kaki": "无广告的免费 Android 应用。",
+    "privasi": "隐私政策",
+    "kontak": "联系方式",
+    "salah": "页面未找到",
+    "salah_isi": "网址可能输错了，或页面已移动。",
+    "ke_beranda": "返回首页",
+    "menu_beranda": "首页",
+    "jejak": "面包屑导航",
+    "semua_aplikasi": "全部应用",
+    "kaki_aplikasi": "应用",
+    "kaki_bantuan": "帮助",
+    "kaki_tentang": "MasHIRO Labs",
+    "kirim_email": "发送邮件",
+    "privasi_situs": "网站隐私",
+    "merek_dagang": "Android 是 Google LLC 的商标。",
+    "hak": "保留所有权利。",
+    "android_ke_atas": "Android {android} 及以上",
+    "lihat_aplikasi": "查看 {nama}"
+  },
+  "beranda": {
+    "judul_tab": "MasHIRO Labs：无广告的免费 Android 应用",
+    "deskripsi": "MasHIRO Labs 制作无广告、无内购的免费 Android 应用。从 Rakit 开始：XAPK、APKM 和 APKS 文件安装器。",
+    "judul": "无广告的免费 Android 应用",
+    "pembuka": "MasHIRO Labs 制作能把一个问题彻底解决的小工具。所有功能对所有人开放。",
+    "lihat": "认识 Rakit",
+    "gambar": "摆放着 MasHIRO Labs 应用图标的白色方格架",
+    "app_judul": "Rakit 能安装非普通 APK 的应用文件",
+    "app_isi": "打开 XAPK、APKM 或 APKS 文件，安装适合你手机的部分。如果失败，Rakit 会告诉你原因和下一步。",
+    "app_tombol": "查看 Rakit",
+    "janji_judul": "我们每个应用都做到的事",
+    "janji": [
+      [
+        "ban",
+        "No ads",
+        "No ads, subscriptions, or in-app purchases."
+      ],
+      [
+        "eye-off",
+        "没有追踪器",
+        "没有分析统计。我们的应用不收集你的数据。"
+      ],
+      [
+        "lock-open",
+        "没有上锁的功能",
+        "捐赠不会解锁任何东西，因为一切早已开放。"
+      ]
+    ],
+    "dukung_judul": "觉得有用？欢迎支持我们",
+    "dukung_isi": "捐赠帮助我们继续开发这些应用。无论是否捐赠，所有功能都照常开放。",
+    "lihat_semua": "查看全部应用",
+    "lain_judul": "更多应用",
+    "panduan_judul": "快速指南",
+    "panduan_isi": "常见问题的分步解答。"
+  },
+  "slug": {
+    "katalog": "apps",
+    "privasi_situs": "privacy"
+  },
+  "katalog": {
+    "judul_tab": "无广告的免费 Android 应用 | MasHIRO Labs",
+    "deskripsi": "浏览 MasHIRO Labs 的 Android 应用。全部免费，无广告、无内购。",
+    "judul": "全部应用",
+    "pembuka": "每个应用都有单独页面，介绍详情、权限和安装方法。",
+    "catatan": "新应用会出现在此页面。"
+  },
+  "privasi_situs": {
+    "judul_tab": "MasHIRO Labs 网站隐私政策",
+    "deskripsi": "MasHIRO Labs 网站不使用 Cookie 和分析统计。了解托管、捐赠、邮件以及各应用的隐私政策。",
+    "judul": "本网站的隐私",
+    "pembuka": "本网站不使用 Cookie、分析统计或广告。",
+    "bagian": [
+      [
+        "访问时会记录什么",
+        [
+          "本网站托管于 GitHub Pages，GitHub 出于安全考虑记录访问者的 IP 地址。字体和脚本均从本站加载，不来自第三方。"
+        ]
+      ],
+      [
+        "捐赠",
+        [
+          "支持按钮会打开 SociaBuzz 页面。付款由 SociaBuzz 按其隐私政策处理。"
+        ]
+      ],
+      [
+        "邮件",
+        [
+          "如果你发送邮件，你的地址和内容仅用于回复你。"
+        ]
+      ]
+    ],
+    "aplikasi": "各应用的政策",
+    "kontak_isi": "有关隐私的问题可发送至此邮箱："
+  }
+}
