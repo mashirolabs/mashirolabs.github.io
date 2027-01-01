@@ -15,7 +15,7 @@
       "Android {android} ve üzeri"
     ],
     "layar_judul": "İçine bir bak",
-    "layar_catatan": "Görsellerdeki uygulama ve dosya adları yalnızca örnektir. Görseller İngilizce arayüzü gösterir.",
+    "layar_catatan": "Görsellerdeki uygulama ve dosya adları yalnızca örnektir.",
     "layar": [
       [
         "beranda",
@@ -178,7 +178,7 @@
       ],
       [
         "Dosya seç",
-        "Uyumlu bir dosyada \"Install\"a dokun, Android sorunca onayla."
+        "Uyumlu bir dosyada \"Yükle\"ye dokun, Android sorunca onayla."
       ]
     ],
     "pasang_tautan": "XAPK yükleme için tam rehber",
@@ -215,7 +215,7 @@
       "android_nilai": "{android}",
       "arsitektur": "Mimari",
       "bahasa": "Uygulama dilleri",
-      "bahasa_nilai": "Endonezce, İngilizce",
+      "bahasa_nilai": "Endonezce, İngilizce, İspanyolca, Portekizce (Brezilya), Rusça, Türkçe, Vietnamca, Hintçe",
       "harga": "Fiyat",
       "harga_nilai": "Ücretsiz, reklam ve satın alma yok",
       "pembuat": "Geliştirici",
@@ -294,10 +294,10 @@
       ],
       [
         "Durumunu kontrol et",
-        "\"Compatible\", Android sürümü ve işlemcinin uyduğu anlamına gelir. Dosya uyumsuzsa düğme \"Why?\" olur."
+        "\"Uyumlu\", Android sürümü ve işlemcinin uyduğu anlamına gelir. Dosya uyumsuzsa düğme \"Neden?\" olur."
       ],
       [
-        "\"Install\"a dokun",
+        "\"Yükle\"ye dokun",
         "Android sorunca onayla, sonra uygulamayı aç."
       ]
     ],
@@ -366,7 +366,7 @@
       [
         "İzinler",
         [
-          "Dosya erişimi uygulama dosyalarını bulup okumak ve dışa aktarımları kaydetmek için kullanılır. Yükleme izni yalnızca \"Install\"a dokunduğunda kullanılır. Kaldırma isteğini her zaman Android onaylatır. Bildirimler ilerlemeyi gösterir. Her izni Android ayarlarından geri alabilirsin."
+          "Dosya erişimi uygulama dosyalarını bulup okumak ve dışa aktarımları kaydetmek için kullanılır. Yükleme izni yalnızca \"Yükle\"ye dokunduğunda kullanılır. Kaldırma isteğini her zaman Android onaylatır. Bildirimler ilerlemeyi gösterir. Her izni Android ayarlarından geri alabilirsin."
         ]
       ],
       [

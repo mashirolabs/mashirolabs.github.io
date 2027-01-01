@@ -149,7 +149,7 @@ class Laman:
         if s.jenis == "laman":
             app = {"@type": "SoftwareApplication", "name": s.x["judul"], "alternateName": s.a["teks"][s.b]["nama"], "url": s.alamat(),
                    "description": s.x["deskripsi"].replace("{android}", s.a["android_min"]), "operatingSystem": f'Android {s.a["android_min"]}+',
-                   "applicationCategory": "UtilitiesApplication", "inLanguage": ["id", "en"], "author": {"@id": org["@id"]},
+                   "applicationCategory": "UtilitiesApplication", "inLanguage": s.a["bahasa"], "author": {"@id": org["@id"]},
                    "image": f'{SITUS["alamat"]}/aset/{s.app}/ikon-512.png', "screenshot": [f'{SITUS["alamat"]}/aset/{s.app}/{n}-{s.layar_bahasa(s.app)}-720.webp' for n, *_ in s.x["layar"]],
                    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
             if r := s.a["rilis"]:

@@ -15,7 +15,7 @@
       "Android {android} ou superior"
     ],
     "layar_judul": "Veja por dentro",
-    "layar_catatan": "Os nomes de apps e arquivos nas imagens são apenas exemplos. As imagens mostram o app em inglês.",
+    "layar_catatan": "Os nomes de apps e arquivos nas imagens são apenas exemplos.",
     "layar": [
       [
         "beranda",
@@ -178,7 +178,7 @@
       ],
       [
         "Escolha um arquivo",
-        "Toque em \"Install\" num arquivo compatível e aprove quando o Android perguntar."
+        "Toque em \"Instalar\" num arquivo compatível e aprove quando o Android perguntar."
       ]
     ],
     "pasang_tautan": "Guia completo para instalar arquivos XAPK",
@@ -215,7 +215,7 @@
       "android_nilai": "{android}",
       "arsitektur": "Arquitetura",
       "bahasa": "Idiomas do app",
-      "bahasa_nilai": "Indonésio, inglês",
+      "bahasa_nilai": "Indonésio, inglês, espanhol, português (Brasil), russo, turco, vietnamita, híndi",
       "harga": "Preço",
       "harga_nilai": "Grátis, sem anúncios nem compras",
       "pembuat": "Desenvolvedor",
@@ -294,10 +294,10 @@
       ],
       [
         "Confira o status",
-        "\"Compatible\" significa que a versão do Android e o processador servem. Se o arquivo não for compatível, o botão vira \"Why?\""
+        "\"Compatível\" significa que a versão do Android e o processador servem. Se o arquivo não for compatível, o botão vira \"Por quê?\""
       ],
       [
-        "Toque em \"Install\"",
+        "Toque em \"Instalar\"",
         "Aprove quando o Android perguntar e abra o app."
       ]
     ],
@@ -366,7 +366,7 @@
       [
         "Permissões",
         [
-          "O acesso a arquivos serve para achar e ler arquivos de apps e salvar exportações. A permissão de instalar é usada só quando você toca em \"Install\". O Android sempre confirma um pedido de desinstalação. As notificações mostram o progresso. Você pode revogar qualquer permissão nos ajustes do Android."
+          "O acesso a arquivos serve para achar e ler arquivos de apps e salvar exportações. A permissão de instalar é usada só quando você toca em \"Instalar\". O Android sempre confirma um pedido de desinstalação. As notificações mostram o progresso. Você pode revogar qualquer permissão nos ajustes do Android."
         ]
       ],
       [

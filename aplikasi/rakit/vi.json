@@ -15,7 +15,7 @@
       "Android {android} trở lên"
     ],
     "layar_judul": "Xem bên trong",
-    "layar_catatan": "Tên ứng dụng và file trong ảnh chỉ là ví dụ. Ảnh chụp giao diện tiếng Anh.",
+    "layar_catatan": "Tên ứng dụng và file trong ảnh chỉ là ví dụ.",
     "layar": [
       [
         "beranda",
@@ -178,7 +178,7 @@
       ],
       [
         "Chọn file",
-        "Chạm \"Install\" ở file tương thích, rồi chấp thuận khi Android hỏi."
+        "Chạm \"Cài đặt\" ở file tương thích, rồi chấp thuận khi Android hỏi."
       ]
     ],
     "pasang_tautan": "Hướng dẫn đầy đủ cách cài file XAPK",
@@ -215,7 +215,7 @@
       "android_nilai": "{android}",
       "arsitektur": "Kiến trúc",
       "bahasa": "Ngôn ngữ của ứng dụng",
-      "bahasa_nilai": "Tiếng Indonesia, tiếng Anh",
+      "bahasa_nilai": "Tiếng Indonesia, tiếng Anh, tiếng Tây Ban Nha, tiếng Bồ Đào Nha (Brazil), tiếng Nga, tiếng Thổ Nhĩ Kỳ, tiếng Việt, tiếng Hindi",
       "harga": "Giá",
       "harga_nilai": "Miễn phí, không quảng cáo hay mua hàng",
       "pembuat": "Nhà phát triển",
@@ -294,10 +294,10 @@
       ],
       [
         "Xem trạng thái",
-        "\"Compatible\" nghĩa là phiên bản Android và bộ xử lý phù hợp. Nếu file không tương thích, nút đổi thành \"Why?\""
+        "\"Tương thích\" nghĩa là phiên bản Android và bộ xử lý phù hợp. Nếu file không tương thích, nút đổi thành \"Vì sao?\""
       ],
       [
-        "Chạm \"Install\"",
+        "Chạm \"Cài đặt\"",
         "Chấp thuận khi Android hỏi, rồi mở ứng dụng."
       ]
     ],
@@ -366,7 +366,7 @@
       [
         "Quyền",
         [
-          "Quyền truy cập file dùng để tìm, đọc file ứng dụng và lưu bản xuất. Quyền cài đặt chỉ dùng khi bạn chạm \"Install\". Android luôn yêu cầu xác nhận khi gỡ ứng dụng. Thông báo dùng để hiện tiến độ. Bạn có thể thu hồi mọi quyền trong cài đặt Android."
+          "Quyền truy cập file dùng để tìm, đọc file ứng dụng và lưu bản xuất. Quyền cài đặt chỉ dùng khi bạn chạm \"Cài đặt\". Android luôn yêu cầu xác nhận khi gỡ ứng dụng. Thông báo dùng để hiện tiến độ. Bạn có thể thu hồi mọi quyền trong cài đặt Android."
         ]
       ],
       [
