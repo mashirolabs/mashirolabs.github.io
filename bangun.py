@@ -149,8 +149,9 @@ class Laman:
         og = f'{SITUS["alamat"]}/aset/bagikan-{s.app or "beranda"}-{s.b}.png'
         alt = "".join(f'<link rel="alternate" hreflang="{b}" href="{s.alamat(b=b)}">' for b in ISI) + f'<link rel="alternate" hreflang="x-default" href="{s.alamat(b=SITUS["utama"])}">'
         judul, des = e(s.x["judul_tab"]), s.isi(s.x["deskripsi"])
+        verif = f'<meta name="google-site-verification" content="{e(SITUS["verifikasi_google"])}">' if s.h == "beranda" else ""
         return (f'<meta charset="utf-8"><title>{judul}</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{des}">'
-                f'{"<meta name=robots content=noindex>" if CONTOH else ""}<link rel="canonical" href="{s.alamat()}">{alt}'
+                f'{verif}{"<meta name=robots content=noindex>" if CONTOH else ""}<link rel="canonical" href="{s.alamat()}">{alt}'
                 f'<meta property="og:type" content="website"><meta property="og:site_name" content="{SITUS["nama"]}"><meta property="og:title" content="{judul}"><meta property="og:description" content="{des}">'
                 f'<meta property="og:url" content="{s.alamat()}"><meta property="og:locale" content="{s.t["og"]}"><meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">'
                 f'<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#0e1415" media="(prefers-color-scheme:dark)">'
